@@ -35,7 +35,7 @@
     "community": {
         "followers": "Seguidores",
         "posts": "Publicaciones",
-        "tags": "Distintivos de uso",
+        "tags": "Etiquetas",
         "recent": "Recientes",
         "popular": "Populares",
         "followers_count": "{{count}} seguidores",
@@ -107,7 +107,7 @@
         },
         "new_empathy": {
             "message/one": "A <empathy_one /> le mola tu mensaje.",
-            "message/two": "A <empathy_one /> y <empathy_two /> les mola tu mensaje.",
+            "message/two": "<empathy_one />, <empathy_two /> les mola tu publicación.",
             "message/three": "A <empathy_one />, <empathy_two />, y a {{count_other}} más les mola tu mensaje.",
             "message/multiple": "A <empathy_one />, <empathy_two /> y otros {{count_other}} les mola tu mensaje."
         },
