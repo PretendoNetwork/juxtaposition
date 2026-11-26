@@ -76,7 +76,7 @@
         "gdpr_download": "下载用户数据",
         "gdpr_download_action": "下载",
         "show_profile": "允许访客查看你的个人资料",
-        "notify_empathy": "显示「赞同！」通知",
+        "notify_empathy": "显示\"赞同！\"通知",
         "notify_follows": "显示关注通知",
         "notify_reply": "显示回复/评论通知"
     },
@@ -92,10 +92,10 @@
             "message/multiple": "<follower_one />、<follower_two /> 和 {{count_other}} 位其他用户开始关注你！"
         },
         "post_deleted": {
-            "post_removed": "您的帖子「{{postId}}」已被删除。",
-            "post_removed_for_reason": "您的帖子「{{postId}}」已被删除，原因如下：「{{reason}}」。",
-            "comment_removed": "您的评论「{{postId}}」已被删除。",
-            "comment_removed_for_reason": "您的评论「{{postId}}」已被删除，原因如下：「{{reason}}」。",
+            "post_removed": "您的帖子\"{{postId}}\"已被删除。",
+            "post_removed_for_reason": "您的帖子\"{{postId}}\"已被删除，原因如下：\"{{reason}}\"。",
+            "comment_removed": "您的评论\"{{postId}}\"已被删除。",
+            "comment_removed_for_reason": "您的评论\"{{postId}}\"已被删除，原因如下：\"{{reason}}\"。",
             "footer": "点击此消息即可查看 Juxtaposition 行为准则。如有任何疑问，请联系 Pretendo Network 论坛的版主（{{contactModsUrl}}）。"
         },
         "limited_from_posting": {
@@ -204,12 +204,13 @@
         "sort_oldest_first": "按最旧排序",
         "replies_heading": "回复",
         "spoiler_label": "剧透",
-        "removedBySelf": "作者"
+        "removedBySelf": "作者",
+        "removedBy": "移除者:"
     },
     "reporting": {
         "title": "举报帖子",
         "submit": "提交举报",
-        "description": "你即将举报一篇违反 Juxtaposition 行为准则的帖子。此举报将仅发送给 Juxtaposition 版主，而不会发送给此帖子的创建者。",
+        "description": "你即将举报一篇违反 Juxtaposition 行为准则的帖子。此举报只会发送给 Juxtaposition 的版主，而不会发送给此帖子的创建者。",
         "label": "原因：",
         "additional_info_placeholder": "输入其他评论或信息",
         "reason_spoiler": "剧透",
@@ -229,7 +230,7 @@
         "reason_offtopic": "无关内容（规则 4）",
         "reason_piracy_new": "盗版行为（规则 5）",
         "reason_exploits": "API滥用/利用漏洞（规则 8）",
-        "reason_drama": "戏剧化（规则 9）",
+        "reason_drama": "戏剧冲突（规则 9）",
         "reason_cheating": "线上作弊（规则 10）",
         "reason_spoiler_new": "剧透（规则 11）",
         "reason_personal_info_new": "个人信息（规则 12）",
