@@ -17,7 +17,15 @@
         "next": "次へ",
         "friend_requests": "フレンド申請",
         "updates": "アップデート",
-        "search": "検索..."
+        "search": "検索...",
+        "global_feed": "グローバルフィード",
+        "global_feed_short": "グローバル",
+        "my_feed": "マイフィード",
+        "people_feed": "フィード(フォロー中のみ)",
+        "people_feed_short": "フォロー中",
+        "load_more": "さらに読み込む",
+        "system_message": "システムメッセージ",
+        "mascot_name": "Bandwidth"
     },
     "all_communities": {
         "text": "すべてのコミュニティ",
@@ -30,7 +38,13 @@
         "tags": "タグ",
         "recent": "最近の投稿",
         "popular": "人気の投稿",
-        "description": "このコミュニティについて"
+        "description": "このコミュニティについて",
+        "related": "関連するコミュニティ",
+        "tags_not_applicable": "N/A",
+        "closed": "このコミュニティには新しく投稿できません。",
+        "followers_count": "{{count}} フォロワー",
+        "related_short": "関連する",
+        "related_to": "{{community}}に関連するコミュニティ"
     },
     "user_page": {
         "country": "国",
@@ -48,7 +62,10 @@
         "supporter_tag": "サポーター",
         "banned": "BANされているユーザー",
         "deleted": "削除されたユーザー",
-        "not_found": "ユーザーが存在しません"
+        "not_found": "ユーザーが存在しません",
+        "game_experience_unknown": "不明",
+        "friend_requests": "申請",
+        "developer_tag": "開発者"
     },
     "user_settings": {
         "profile_settings": "プロフィール設定",
@@ -56,7 +73,12 @@
         "show_birthday": "プロフィールに誕生日を表示",
         "show_game": "プロフィールにゲームの腕前を表示",
         "save_action": "設定を保存",
-        "gdpr_download_action": "ダウンロード"
+        "gdpr_download_action": "ダウンロード",
+        "show_profile": "プロフィールをゲストに表示",
+        "notify_empathy": "「そうだね」の通知を表示",
+        "notify_follows": "フォローの通知を表示",
+        "notify_reply": "返信/コメントの通知を表示",
+        "gdpr_download": "ユーザーデータをダウンロード"
     },
     "activity_feed": {
         "empty": "空っぽです。誰かをフォローしてみましょう！"
@@ -64,19 +86,47 @@
     "notifications": {
         "none": "おしらせがありません。",
         "new_follower": {
-            "message/three": "<follower_one />さん、<follower_two />さん、ほか{{count_other}}人にフォローされました!",
-            "message/one": "<follower_one />さんにフォローされました!",
-            "message/two": "<follower_one />さん、<follower_two />さんにフォローされました!",
-            "message/multiple": "<follower_one />さん、<follower_two />さん、ほか{{count_other}}人にフォローされました!"
+            "message/three": "<follower_one /> さん、<follower_two /> さん、ほか{{count_other}} 人にフォローされました！",
+            "message/one": "<follower_one /> さんにフォローされました！",
+            "message/two": "<follower_one /> さん、<follower_two /> さんにフォローされました！",
+            "message/multiple": "<follower_one /> さん、<follower_two /> さん、ほか{{count_other}} 人にフォローされました！"
+        },
+        "new_empathy": {
+            "message/one": "<empathy_one /> さんがあなたの投稿に「そうだね」を付けました！",
+            "message/two": "<empathy_one /> さん、<empathy_two /> さんがあなたの投稿に「そうだね」を付けました！",
+            "message/three": "<empathy_one /> さん、<empathy_two /> さん、ほか{{count_other}} 人があなたの投稿に「そうだね」を付けました！",
+            "message/multiple": "<empathy_one /> さん、<empathy_two /> さん、ほか{{count_other}} 人があなたの投稿に「そうだね」を付けました！"
+        },
+        "new_reply": "<reply_author /> さんがあなたの投稿にコメントを付けました！",
+        "post_deleted": {
+            "post_removed": "あなたの投稿「{{postId}}」は削除されました。",
+            "post_removed_for_reason": "あなたの投稿「{{postId}}」は、以下の理由により削除されました: {{reason}}",
+            "comment_removed": "あなたのコメント「{{postId}}」は削除されました。",
+            "comment_removed_for_reason": "あなたのコメント「{{postId}}」は、以下の理由により削除されました: {{reason}}",
+            "footer": "このメッセージをクリックして、Juxtapositionのコミュニティガイドラインを確認してください。ご質問がある場合は、Pretendo Networkフォーラムにてモデレーターまでお問い合わせください ({{contactModsUrl}})。"
+        },
+        "limited_from_posting": {
+            "message": "あなたは投稿が制限されています。",
+            "message_with_reason": "あなたは投稿が制限されています。理由: {{reason}}",
+            "temporary": "あなたは{{until}}まで投稿が制限されています。",
+            "temporary_with_reason": "あなたは{{until}}まで投稿が制限されています。理由: {{reason}}",
+            "footer": "このメッセージをクリックして、Juxtapositionのコミュニティガイドラインを確認してください。ご質問がある場合は、Pretendo Networkフォーラムにてモデレーターまでお問い合わせください ({{banAppealUrl}})。"
         }
     },
     "new_post": {
-        "post_to": "次に投稿する{{user}}",
+        "post_to": "{{user}}の投稿にコメントする",
         "swearing": "投稿に露骨な表現を含めないでください。",
-        "painting_close": "キャンセル"
+        "painting_close": "キャンセル",
+        "automod_error": "あなたの投稿には、Juxtapositionでは許可されていない内容が含まれています。詳細については、https://preten.do/juxt-rules をご覧ください",
+        "new_post_short": "投稿",
+        "content_placeholder": "コミュニティやフォロワーに向けて、自分の考えを投稿してみましょう。",
+        "screenshots_coming_soon": "スクリーンショットはまだ準備できていません。また後で確認してください！",
+        "no_screenshot": "スクリーンショットなし",
+        "spoiler_label": "ネタバレ",
+        "painting_submit": "OK"
     },
     "setup": {
-        "welcome": "Juxtapositionへようこそ!",
+        "welcome": "Juxtapositionへようこそ！",
         "welcome_text": "Juxtは、Miiキャラクターを使って世界中の人々をつなぐゲームコミュニティです。 Juxt を使用して、ゲーム体験を共有し、世界中の人々と出会いましょう。",
         "beta": "ベータ版免責事項",
         "beta_text": {
@@ -88,7 +138,7 @@
         "info_text": "Juxtは世界中の人々と交流できる、ユーザー主導のゲームコミュニティです。ゲームコミュニティで\n                文字や絵を用いて投稿をしたり、直接友達とメッセージ交換ができます。",
         "rules": "Juxtのルール",
         "rules_text": {
-            "first": "以下のルールはJuxtをみんなが楽しく過ごせる経験にするため守ってほしい、重要なルールです。Juxt行動規範にはもっと詳しい内容が書かれていますので、そちらも参考しながらよくお読みください。",
+            "first": "以下のルールはJuxtをみんなが楽しく過ごせる経験にするために守ってほしい、重要なルールです。Juxtのコミュニティガイドラインにはもっと詳しい内容が書かれていますので、そちらも参考しながらよくお読みください。",
             "second": "投稿は世界中で閲覧可能",
             "third": "Juxt には、世界中の人々が自分の考えを共有できるゲームコミュニティがたくさんあります。コミュニティに投稿したものは、誰もが見ることができることを忘れないでください。誰もが楽しめる方法で自分を表現してください。常識を働かせて、投稿する前によく考えてください。 Juxt はブラウザからもアクセスできるサービスです。Juxt を使用していない人にも投稿が表示される可能性があることに注意してください。さらに、友達の投稿にあなたがコメントした内容は、あなたの友達だけでなく、世界中の人々にも表示されます。このことを覚えておいてください。",
             "fourth": "他の人々に優しく",
@@ -97,8 +147,8 @@
             "seventh": "Juxtで誰かを知ることは現実でその誰かを知ることと全く違うことを忘れないでください。絶対にあなたのメールアドレス、住所、職場または学校の名前、その他自分のことを特定できる情報をJuxt上の誰にも教えず、他人のものも絶対教えないようにして下さい。また、もしJuxtの誰かが現実世界で会うことを誘ってきたら、承諾しないでください。Juxtはオンライン上のコミュニティであり、現実世界の交流会の招集サービスではありません。",
             "eighth": "ネタバレは投稿しない",
             "ninth": "ゲームのヒントやコツを求めてJuxtに来る人もいれば、ゲームの秘密をすべて自分で発見したい人もいます。ゲームの秘密やストーリーを明らかにする投稿は「ネタバレ」と呼ばれます。もしゲームのネタバレになりそうなについて投稿する場合は、投稿を送信する前に、必ず [ネタバレ]ボックスをオンにしてください。こうすることで、ネタバレされたくない人はあなたの投稿を見ようとしないでしょう。",
-            "tenth": "行動規範違反",
-            "eleventh": "私たちの目標は、Juxtが誰でも楽しく過ごせるところであり続けるようにする、ということです。が楽しく過ごせるところであることを維持することです。もし誰かがJuxt行動規範を破った場合は、その状況にあった対処をします。最悪、破ったユーザーやコンソールをブロックすることも有り得ますのでご注意ください。",
+            "tenth": "コミュニティガイドライン違反",
+            "eleventh": "私たちは、Juxtを誰にとっても楽しく快適な場であり続けることを目指しています。もし誰かがJuxtのコミュニティガイドラインを破った場合は、その状況にあった対処をします。最悪、破ったユーザーやコンソールをブロックすることも有り得ますのでご注意ください。",
             "twelfth": "あのゲーム、やってみた？",
             "thirteenth": "プレイしたゲームをコミュニティに投稿している場合、投稿にはプレイ済みであることを示すアイコンが表示されます。"
         },
@@ -109,12 +159,13 @@
             "intermediate": "中級者",
             "expert": "上級者"
         },
-        "analytics": "Analytics",
+        "analytics": "分析",
         "analytics_text": "Juxtapositionは、ユーザーたちが私たちのサービスをどのように使っているかを追跡するために、Cloudflare Web Analyticsを使用しています。収集されたデータは訪れた回数、訪れたページ、サイトで過ごした時間を含み、それに限りません。このデータはあなたといかなる方法でも結び付かれてなく、私たちやCloudflareの広告にも使われません。",
         "ready": "Juxt利用準備完了",
         "ready_text": "まず、コミュニティをいくつか確認して、世界中の人々がどんな投稿をしているか確認してみてください。この機会にJuxtに慣れておきましょう。途中で新しい発見があるかもしれません！",
         "done": "Juxtで良い時間を！",
-        "done_button": "行きましょう！"
+        "done_button": "行きましょう！",
+        "title": "Juxtapositionの設定"
     },
     "login": {
         "login_action": "ログイン",
@@ -123,11 +174,75 @@
         "username": "ユーザー名",
         "password": "パスワード",
         "forgot_password": "パスワードを忘れた場合",
-        "no_account": "アカウントをお持ちでない場合"
+        "no_account": "アカウントをお持ちでない場合",
+        "heading": "Juxtaposition にサインイン",
+        "no_account_setup": "アカウントは、Wii Uか3DSを連携している場合のみ作成できます。"
     },
     "error": {
         "title": "エラー {{code}}",
         "heading": "エラー {{code}}：{{message}}",
-        "message_web": "現在の<status>サービス状況</status>を確認するか、<newline/><home>トップページ</home>へ戻ってください"
+        "message_web": "現在の<status>サービス状況</status>を確認するか、<newline/><home>トップページ</home>へ戻ってください",
+        "error_details": "リクエストID: {{id}}",
+        "message": "おっと！お探しのページは見つかりませんでした。<newline/>リンクを確認するか、後でもう一度試してください",
+        "no_access": "このアプリにアクセスする権限がありません ({{code}})"
+    },
+    "friend_requests": {
+        "none": "フレンド申請はありません"
+    },
+    "post": {
+        "title": "{{username}}の投稿",
+        "heading": "投稿",
+        "yeahs_count/one": "<count/> 人がこの投稿に「そうだね」を付けました。",
+        "yeahs_count/multiple": "<count/> 人がこの投稿に「そうだね」を付けました。",
+        "show_spoiler": "ネタバレを見る",
+        "spoiler_label": "ネタバレ",
+        "reply_post": "返信",
+        "report_post": "投稿を報告する",
+        "delete_post": "投稿を削除する",
+        "removed": "投稿は削除されました。",
+        "removedBy": "削除者:",
+        "removedBySelf": "投稿者",
+        "copy_link": "リンクをコピー",
+        "sort_newest_first": "新しい順",
+        "sort_oldest_first": "古い順",
+        "replies_heading": "返信"
+    },
+    "reporting": {
+        "description": "「Juxtapositionのコミュニティガイドライン」に違反する投稿を報告しようとしています。この報告はJuxtapositionのモデレーターにのみ送信され、投稿者には通知されません。",
+        "title": "投稿を報告する",
+        "submit": "報告を送信",
+        "label": "理由:",
+        "additional_info_placeholder": "追加のコメントや情報を入力してください",
+        "reason_spoiler": "ネタバレ",
+        "reason_personal_info": "個人情報",
+        "reason_violence": "暴力的なコンテンツ",
+        "reason_inappropiate": "不適切/有害な行為",
+        "reason_bullying": "ヘイト/嫌がらせ",
+        "reason_advertising": "広告行為",
+        "reason_nsfw": "性的コンテンツ",
+        "reason_piracy": "海賊行為",
+        "reason_inappropiate_ingame": "ゲーム内での不適切な行動",
+        "reason_missing_images": "画像が見つかりません",
+        "reason_others": "その他",
+        "reason_not_nice": "意地悪/失礼な行為/ヘイト (ルール1)",
+        "reason_inappropriate": "不適切/NSFW (ルール2)",
+        "reason_spam": "スパム/宣伝行為 (ルール3)",
+        "reason_offtopic": "違う話題 (ルール4)",
+        "reason_piracy_new": "海賊行為 (ルール5)",
+        "reason_exploits": "APIの悪用/バグの悪用 (ルール8)",
+        "reason_drama": "揉め事 (ルール9)",
+        "reason_cheating": "オンラインでのチート行為 (ルール10)",
+        "reason_spoiler_new": "ネタバレ (ルール11)",
+        "reason_personal_info_new": "個人情報 (ルール12)",
+        "reason_politics": "政治行為 (ルール13)",
+        "reason_misinformation": "誤情報/不適切なアドバイス (ルール14)",
+        "reason_impersonation": "なりすまし行為 (ルール15)"
+    },
+    "moderation": {
+        "title": "モデレーション",
+        "silently_delete_post": "無告知の削除",
+        "mark_as_spoiler": "ネタバレとしてマークする",
+        "mark_as_not_spoiler": "ネタバレを取り除く",
+        "moderate_user": "ユーザーのモデレート"
     }
 }
