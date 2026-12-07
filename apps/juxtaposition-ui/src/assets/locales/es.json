@@ -35,7 +35,7 @@
     "community": {
         "followers": "Seguidores",
         "posts": "Publicaciones",
-        "tags": "Etiquetas",
+        "tags": "Distintivos de uso",
         "recent": "Recientes",
         "popular": "Populares",
         "followers_count": "{{count}} seguidores",
@@ -76,7 +76,7 @@
         "gdpr_download": "Descargar información de usuario",
         "gdpr_download_action": "Descargar",
         "show_profile": "Mostrar perfil a invitados",
-        "notify_empathy": "Mostrar notificaciones de \"Mola\" recibidios",
+        "notify_empathy": "Mostrar notificaciones de \"Mola\" recibidos",
         "notify_follows": "Mostrar notificaciones de seguimiento",
         "notify_reply": "Mostrar notificaciones de comentarios"
     },
@@ -107,7 +107,7 @@
         },
         "new_empathy": {
             "message/one": "A <empathy_one /> le mola tu mensaje.",
-            "message/two": "<empathy_one />, <empathy_two /> les mola tu publicación.",
+            "message/two": "A <empathy_one /> y <empathy_two /> les mola tu mensaje.",
             "message/three": "A <empathy_one />, <empathy_two />, y a {{count_other}} más les mola tu mensaje.",
             "message/multiple": "A <empathy_one />, <empathy_two /> y otros {{count_other}} les mola tu mensaje."
         },
@@ -127,7 +127,7 @@
     },
     "setup": {
         "welcome": "¡Estás en Juxtaposition!",
-        "welcome_text": "Juxt es una comunidad de videojuegos que conecta a personas de todo el mundo mediante personajes Mii. Usa Juxt para compartir tus experiencias de juego y conocer a gente de todo el mundo.",
+        "welcome_text": "Juxt es un nuevo servicio en línea a través del cual los usuarios de todo el mundo pueden interactuar usando sus personajes Mii. Gracias a Juxt, te resultará más sencillo compartir tus experiencias de juego con otros usuarios.",
         "beta": "Información de la beta",
         "beta_text": {
             "first": "¡Te damos la bienvenida a la beta pública de Pretendo Network! Aunque han cambiado muchas cosas desde la primera beta pública, Juxt sigue siendo un proyecto en desarrollo y muchas cosas pueden cambiar en cualquier momento.",
@@ -146,7 +146,7 @@
             "sixth": "No publiques datos personales propios ni ajenos",
             "seventh": "Recuerda que conocer a alguien en Juxt no es lo mismo que conocerse en la vida real. Nunca compartas en Juxt tu dirección de correo electrónico, tu dirección postal, el nombre de tu trabajo o tu centro de estudios y en general información que te identifique personalmente. Tampoco publiques nunca datos de otras personas. Incluso un simple apodo puede ser información suficiente para que alguien sepa quién eres, así que ten cuidado. Si alguien te invita a través de Juxt a conoceros en la vida real, no aceptes. Juxt es una comunidad en línea y no debe usarse para organizar encuentros en persona.",
             "eighth": "No reveles datos clave",
-            "ninth": "Algunas personas recurren a Juxt para buscar pistas y trucos sobre juegos, pero otras prefieren descubrir los secretos por si mismas. A los mensajes que revelen secretos de un juego o de su historia se los llamamos \"revelaciones\". Si vas revelar datos sobre un juego en un mensaje, marca la casilla \"Revelaciones\" correspondiente antes de publicarlo. De esta manera, quien no quiera recibir dicha información no verá el mensaje.",
+            "ninth": "Algunas personas recurren a Juxt para buscar pistas y trucos sobre juegos, pero otras prefieren descubrir los secretos por si mismas. A los mensajes que revelen secretos de un juego o de su historia los llamamos \"revelaciones\". Si vas a revelar datos sobre un juego en un mensaje, marca la casilla \"Revelaciones\" correspondiente antes de publicarlo. De esta manera, quien no quiera recibir dicha información no verá el mensaje.",
             "tenth": "Infracciones de las normas de uso",
             "eleventh": "Nuestro objetivo es hacer que Juxt sea un lugar divertido y agradable para todos. Las infracciones de las normas de uso en Juxt se sancionarán debidamente, incluso con la expulsión del usuario infractor o el bloqueo de la consola desde la que se haya cometido la infracción.",
             "twelfth": "¿Has jugado a este juego?",
@@ -236,7 +236,7 @@
         "reason_impersonation": "Suplantación de identidad (Regla 15)"
     },
     "friend_requests": {
-        "none": "No hay solicitudes de amistad"
+        "none": "No tienes solicitudes de amistad"
     },
     "moderation": {
         "moderate_user": "Moderar usuario",
