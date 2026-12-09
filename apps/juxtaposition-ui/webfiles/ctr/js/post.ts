@@ -9,7 +9,7 @@ function deletePost(this: HTMLElement, _e: Event): void {
 
 	var confirm = cave.dialog_twoButton(
 		'Delete Post',
-		'Are you sure you want to delete your post? This cannot be undone.',
+		'Are you sure you want to delete this post? This cannot be undone.',
 		'No',
 		'Yes'
 	);
@@ -31,12 +31,10 @@ function deletePost(this: HTMLElement, _e: Event): void {
 }
 
 function initDeleteButton(): void {
-	var del = document.querySelector('[data-button-delete-post]');
-	if (!del) {
-		return;
+	var dels = document.querySelectorAll('[data-button-delete-post]');
+	for (var i = 0; i < dels.length; i++) {
+		dels[i].addEventListener('click', deletePost);
 	}
-
-	(del as HTMLElement).addEventListener('click', deletePost);
 }
 
 function inc(base: string, val: number): string {
