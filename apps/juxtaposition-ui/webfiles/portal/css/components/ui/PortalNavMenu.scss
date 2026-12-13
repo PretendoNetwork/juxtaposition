@@ -1,0 +1,160 @@
+@use "../../theme" as t;
+
+#nav-menu {
+    * { -webkit-box-sizing: border-box };
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 160px;
+    height: 720px;
+    z-index: 20;
+    overflow: clip;
+
+    background: -webkit-linear-gradient(left, t.$box-shading-top, t.$box-shading-bottom);
+    box-shadow: 0 3px 10px t.$shadow-strong;
+    border-radius: 0 50px 50px 0;
+
+    user-select: none;
+
+    li {
+        // hack: make li too small so its borders are also small
+        margin: 0 15px;
+
+        // abuse box-shadow for a double border
+        box-shadow: 0 -2px 0 t.$nav-menu-divider-top, inset 0 2px 0 t.$nav-menu-divider-bottom;
+        &.selected {
+            box-shadow: none;
+        }
+    }
+
+    a {
+        // undo li hack
+        margin: 0 -15px;
+
+        position: relative;
+        display: -webkit-box;
+        -webkit-box-pack: center;
+        -webkit-box-align: center;
+        -webkit-box-orient: vertical;
+
+        width: 160px;
+        height: 120px;
+
+        line-height: 1;
+        font-size: 20px;
+        letter-spacing: -1px;
+
+        text-shadow: 0 2px 0 t.$nav-menu-text-shadow;
+        color: t.$nav-menu-text;
+    }
+
+    .selected a {
+        box-shadow: 0 2px 0 t.$nav-menu-divider-bottom, inset 0 1px 1px t.$nav-menu-item-selected-shadow-top, inset 0 -1px 1px t.$nav-menu-item-selected-shadow-bottom;
+        color: t.$nav-menu-item-selected-text;
+        background: -webkit-linear-gradient(left, t.$nav-menu-item-selected-background-top, t.$nav-menu-item-selected-background-bottom);
+    }
+
+    .dark a {
+        text-shadow: 0 -2px 0 t.$shadow-strong;
+        color: t.$nav-menu-item-exit-text;
+        background: -webkit-linear-gradient(left, t.$nav-menu-item-exit-background-top, t.$nav-menu-item-exit-background-bottom);
+    }
+    // because of the background on some elements
+    > :first-child a {
+        border-top-right-radius: 50px;
+    }
+    > .last a {
+        border-bottom-right-radius: 50px;
+    }
+
+    .icon {
+        width: 74px;
+        height: 74px;
+
+        &.community {
+            background: url(@/images/icons/nav-community.inline.svg);
+        }
+        &.feed {
+            background: url(@/images/icons/nav-feed.inline.svg);
+        }
+        &.friends {
+            background: url(@/images/icons/nav-friends.inline.svg);
+        }
+        &.news {
+            background: url(@/images/icons/nav-news.inline.svg);
+        }
+        &.exit {
+            background: url(@/images/icons/nav-exit.inline.svg);
+        }
+        &.back {
+            background: url(@/images/icons/nav-back.inline.svg);
+        }
+    }
+    .selected .icon {
+        &.community {
+            background: url(@/images/icons/nav-community-selected.inline.svg);
+        }
+        &.feed {
+            background: url(@/images/icons/nav-feed-selected.inline.svg);
+        }
+        &.friends {
+            background: url(@/images/icons/nav-friends-selected.inline.svg);
+        }
+        &.news {
+            background: url(@/images/icons/nav-news-selected.inline.svg);
+        }
+        &.exit {
+            background: url(@/images/icons/nav-exit-selected.inline.svg);
+        }
+        &.back {
+            background: url(@/images/icons/nav-back-selected.inline.svg);
+        }
+    }
+
+    .mii-icon {
+        background: t.$nav-menu-user-icon-background;
+        border-radius: 10px;
+        box-shadow: 0 -1px 2px t.$shadow-soft;
+
+        img {
+            width: 64px;
+            height: 64px;
+            display: block;
+        }
+    }
+
+    // small hack since the other icons have empty space in them
+    #nav-menu-me div {
+        margin-top: 5px;
+    }
+}
+
+#nav-menu .badge {
+    position: absolute;
+    box-shadow: 0 3px 10px t.$shadow-strong
+}
+
+#nav-menu .badge {
+    min-width: 18px;
+    height: 30px;
+    margin-top: 37px;
+    top: -34px;
+    right: 35px;
+    padding: 0 7px 0 5px;
+    border: 2px solid t.$nav-menu-badge-border;
+    background: -webkit-gradient(linear, left top, left bottom, from(t.$nav-menu-badge-background-top), to(t.$nav-menu-badge-background-bottom));
+    color: t.$nav-menu-badge-text;
+    font-size: 20px;
+    font-weight: 700;
+    text-align: center;
+    line-height: 30px;
+    text-shadow: 0 -1px 1px t.$nav-menu-badge-text-shadow;
+    text-indent: 0;
+    border-radius: 20px;
+    display: none
+}
+
+#nav-menu .selected .badge {
+    margin-top: 39px
+}

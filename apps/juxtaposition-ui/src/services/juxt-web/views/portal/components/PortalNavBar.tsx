@@ -22,13 +22,13 @@ export function PortalNavBar(props: NavBarProps): ReactNode {
 				className={selectedClasses(0)}
 			>
 				<a href="/users/me" data-pjax="#body" data-sound="SE_WAVE_MENU">
-					<span className="mii-icon">
+					<div className="mii-icon">
 						<img
 							src={url.cdn(`/mii/${user.pid}/normal_face.png`)}
 							alt="User Page"
 						/>
-					</span>
-					<span><T k="global.user_page" /></span>
+					</div>
+					<div><T k="global.user_page" /></div>
 				</a>
 			</li>
 			<li
@@ -37,7 +37,8 @@ export function PortalNavBar(props: NavBarProps): ReactNode {
 				className={selectedClasses(1)}
 			>
 				<a href="/feed" data-pjax="#body" data-sound="SE_WAVE_MENU">
-					<T k="global.activity_feed" />
+					<div className="feed icon"></div>
+					<div><T k="global.activity_feed" /></div>
 				</a>
 			</li>
 			<li
@@ -46,7 +47,8 @@ export function PortalNavBar(props: NavBarProps): ReactNode {
 				className={selectedClasses(2)}
 			>
 				<a href="/titles" data-pjax="#body" data-sound="SE_WAVE_MENU">
-					<T k="global.communities" />
+					<div className="community icon"></div>
+					<div><T k="global.communities" /></div>
 				</a>
 			</li>
 			<li
@@ -55,7 +57,8 @@ export function PortalNavBar(props: NavBarProps): ReactNode {
 				className={selectedClasses(3)}
 			>
 				<a href="/news/friend_requests" data-pjax="#body" data-sound="SE_WAVE_MENU">
-					<T k="global.friend_requests" />
+					<div className="friends icon"></div>
+					<div><T k="global.friend_requests" /></div>
 				</a>
 			</li>
 			<li
@@ -64,23 +67,26 @@ export function PortalNavBar(props: NavBarProps): ReactNode {
 				className={selectedClasses(4)}
 			>
 				<a href="/news/my_news" data-pjax="#body" data-sound="SE_WAVE_MENU">
-					<T k="global.notifications" />
+					<div className="news icon"></div>
+					<div><T k="global.notifications" /></div>
 					<span id="news-badge" className="badge">
 						0
 					</span>
 				</a>
 			</li>
 			{/* Oneshot buttons */}
-			<li id="nav-menu-exit">
+			<li id="nav-menu-exit" className="dark last">
 				{/* Sound is handled in exit() callback */}
 				<a role="button" data-navbar-exit>
-					<T k="global.close" />
+					<div className="exit icon"></div>
+					<div><T k="global.close" /></div>
 				</a>
 			</li>
-			<li id="nav-menu-back" className="none">
+			<li id="nav-menu-back" className="none last">
 				{/* Sound is handled in back() callback */}
 				<a role="button" data-navbar-back>
-					<T k="global.go_back" />
+					<div className="back icon"></div>
+					<div><T k="global.go_back" /></div>
 				</a>
 			</li>
 		</menu>
