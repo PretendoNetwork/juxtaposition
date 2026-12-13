@@ -4,6 +4,7 @@
 @use "../components/ui/PortalNavMenu.scss";
 @use "../components/ui/PortalNavTabs.scss";
 @use "../components/ui/PortalSearchForm.scss";
+@use "../components/PortalCommunityHeader.scss";
 @use "../components/PortalListView.scss";
 @use "../components/PortalCommunityList.scss";
 
@@ -514,97 +515,18 @@ h6.yeah-text {
  height:180px;
  width:1280px
 }
-#community-post-list .community-info.with-header-banner {
- padding-top:13px;
- padding-bottom:17px;
- margin-bottom:15px
-}
-.info-content.with-header-banner {
- min-height:65px
-}
-#community-post-list .community-info.with-header-banner .button {
- margin-top:0;
- margin-left:12px
-}
-#community-post-list .community-info .button {
- width:25px;
- padding:0 0 0 35px
-}
-#header .header-button,
-.info-content .button,
-.info-content .button-with-option {
+#header .header-button {
  box-shadow:0 3px 10px t.$shadow-strong;
  line-height:1.2;
  border:0;
  color: t.$button-text;
  display:-webkit-box
 }
-.info-content .button,
-.info-content .button-with-option {
- -webkit-box-align:center;
- -webkit-box-pack:center;
- box-sizing:content-box;
- -webkit-box-sizing:content-box;
- min-height:60px;
- text-align:center;
- font-size:24px;
- background:-webkit-gradient(linear,left top,left bottom,from(t.$button-alt-background-1),color-stop(.5,t.$button-alt-background-1),color-stop(.8,t.$button-alt-background-2),color-stop(.96,t.$button-alt-background-3),to(t.$button-alt-background-4))0 0;
- border-radius:12px;
- cursor:pointer;
- float:right;
- margin:10px 0 0 20px;
- padding:5px 15px 5px 57px
-}
 .favorite-button {
  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='35' height='35' viewBox='0 0 24.5 22' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' class='feather feather-heart' fill='url(%23grad1)'%3E%3ClinearGradient id='grad1' x1='0%25' y1='100%25' x2='0%25' y2='0%25'%3E%3Cstop offset='0%25' style='stop-color:%23495167;stop-opacity:1'%3E%3C/stop%3E%3Cstop offset='100%25' style='stop-color:%23676E87;stop-opacity:1'%3E%3C/stop%3E%3C/linearGradient%3E%3Cpath d='M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z'%3E%3C/path%3E%3C/svg%3E")no-repeat center center,-webkit-gradient(linear,left top,left bottom,from(t.$button-alt-background-1),color-stop(.5,t.$button-alt-background-1),color-stop(.8,t.$button-alt-background-2),color-stop(.96,t.$button-alt-background-3),to(t.$button-alt-background-4))0 0!important
 }
 .favorite-button.checked {
  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='35' height='35' viewBox='0 0 24.5 22' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' class='feather feather-heart' fill='url(%23grad1)'%3E%3ClinearGradient id='grad1' x1='0%25' y1='100%25' x2='0%25' y2='0%25'%3E%3Cstop offset='0%25' style='stop-color:%239046be;stop-opacity:1'%3E%3C/stop%3E%3Cstop offset='100%25' style='stop-color:%23A362D8;stop-opacity:1'%3E%3C/stop%3E%3C/linearGradient%3E%3Cpath d='M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z'%3E%3C/path%3E%3C/svg%3E")no-repeat center center,-webkit-gradient(linear,left top,left bottom,from(t.$button-alt-background-1),color-stop(.5,t.$button-alt-background-1),color-stop(.8,t.$button-alt-background-2),color-stop(.96,t.$button-alt-background-3),to(t.$button-alt-background-4))0 0!important
-}
-#community-post-list .community-info.with-header-banner .title {
- font-size:28px;
- color: t.$community-info-title-text;
- line-height:28px
-}
-#community-post-list .community-info .text,
-#community-post-list .community-info .title {
- width:670px;
- word-wrap:break-word;
- white-space:pre-wrap;
- overflow:clip
-}
-.info-content .text {
- display:block;
- width:640px;
- margin-left:115px
-}
-.info-content .title,
-.info-content .user-organization {
- display:block;
- width:640px;
- margin-left:115px;
- font-size:32px;
- font-weight:700;
- color: t.$info-content-title;
-}
-.info-content .text {
- font-size:24px;
- font-weight:400;
- color: t.$info-content-text;
-}
-#community-post-list .community-info.with-header-banner .text {
- font-size:20px;
- color: t.$community-info-subtitle-text;
- line-height:1.25em;
- display:inline-block;
- white-space:nowrap;
- margin-left:15px
-}
-.info-content {
- position:relative;
- min-height:110px;
- box-shadow:inset 0 -3px 3px t.$community-banner-inset-shadow;
- background: t.$community-info-background url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="100" fill="%233a1e86"><linearGradient id="a" x1="0" x2="311.769" y1="0" y2="0" gradientTransform="scale(3.99464 .33289)" gradientUnits="userSpaceOnUse"><stop offset=".2" stop-color="%2354389f"/><stop offset="1" stop-color="%2354389f" stop-opacity="-2"/></linearGradient><g stroke-width="0" transform="translate(0 15.405)scale(1.15315)"><rect width="60" height="60" x="1050" y="30" rx="5"/><rect width="60" height="60" x="210" y="30" rx="5"/><rect width="60" height="60" x="270" y="-30" rx="5"/><rect width="60" height="60" x="330" y="30" rx="5"/><rect width="60" height="60" x="390" y="-30" rx="5"/><rect width="60" height="60" x="450" y="30" rx="5"/><rect width="60" height="60" x="510" y="-30" rx="5"/><rect width="60" height="60" x="570" y="30" rx="5"/><rect width="60" height="60" x="630" y="-30" rx="5"/><rect width="60" height="60" x="690" y="30" rx="5"/><rect width="60" height="60" x="750" y="-30" rx="5"/><rect width="60" height="60" x="810" y="30" rx="5"/><rect width="60" height="60" x="870" y="-30" rx="5"/><rect width="60" height="60" x="930" y="30" rx="5"/><rect width="60" height="60" x="990" y="-30" rx="5"/></g><path fill="url(%23a)" d="M0 0h1245.405v103.784H0z" style="fill:url(%23a);stroke-width:1.15315"/></svg>') repeat-y right top;
 }
 #header #header-post-button {
  padding-left:75px;
@@ -626,48 +548,16 @@ h6.yeah-text {
 #community-post-list>.header-banner-container {
  padding:0
 }
-#community-post-list .community-info.with-header-banner .icon-container {
- position:relative;
- z-index:2;
- border:4px solid t.$community-info-icon-background;
- margin-left:-4px;
- margin-top:-32px;
- border-radius:14px;
- box-shadow:0 3px 10px t.$shadow-strong
-}
-.community-info .icon-container,
 .community-list .icon-container,
 .title-icon-container,
 .title-info .icon-container {
  background: t.$community-info-icon-background;
-}
-.info-content .icon-container {
- position:relative;
- display:block;
- box-shadow:0 3px 10px t.$shadow-strong
 }
 .icon-container,
 .mii-icon-container,
 .post-permalink-feeling-icon,
 .text>span svg {
  position:relative
-}
-#community-post-list .community-info.with-header-banner .icon {
- box-shadow:none;
- background: t.$community-info-icon-background
-}
-.info-content .icon-container .icon {
- float:none
-}
-.info-content .icon,
-.info-content .icon-container {
- float:left;
- width:96px;
- height:96px;
- border-radius:12px
-}
-.community-info.info-content.with-header-banner {
- margin-top:-15px
 }
 .text>span::before {
  content:"";

@@ -1,0 +1,78 @@
+@use "../theme" as t;
+@use "sass:color";
+
+.community-header {
+    * { -webkit-box-sizing: border-box; }
+    // undo cursed body-content stuff TODO
+    padding: 0 !important;
+
+    .banner {
+        display: block;
+        width: 1280px;
+        height: 180px;
+    }
+
+    .info {
+        padding: 0 40px 0 t.$navbar-width+40px;
+        height: 100px;
+
+        background:
+            -webkit-linear-gradient(
+                left,
+                t.$community-info-background 20%,
+                color.change(t.$community-info-background, $alpha: 0)),
+            url(@/images/community-info.inline.svg) 70px;
+        box-shadow: inset 0 -3px 3px t.$community-banner-inset-shadow;
+
+        display:-webkit-box;
+        -webkit-box-align: center;
+
+        .icon-container {
+            box-sizing: content-box; // kinda hack
+            margin-left: -4px; // budge over to align with unbordered images below
+
+            top: -16px;
+            background: t.$community-info-icon-background;
+            border: 4px solid t.$community-info-icon-background;
+            box-shadow:0 3px 10px t.$shadow-strong;
+            border-radius: 14px;
+            .icon { border-radius: 12px; }
+        }
+        .info-text {
+            -webkit-box-flex: 1;
+            display: -webkit-box;
+            -webkit-box-orient: vertical;
+            -webkit-box-pack: center;
+            padding: 0 15px;
+
+            font-size: 28px;
+            line-height: 32px;
+            color: t.$community-info-title-text;
+
+            >* { height: 32px; }
+            .title {
+                font-weight: 700;
+            }
+            .stats {
+                font-size: 20px;
+
+                // vertical center
+                display: -webkit-box;
+                -webkit-box-align: center;
+
+                >* { display: block; }
+                >:not(:first-child) { margin-left: 5px; }
+                .inline-icon { width: 24px; }
+            }
+        }
+    }
+
+    .button {
+        display: block;
+        width: 60px;
+        height: 60px;
+
+        border-radius: 12px;
+        box-shadow:0 3px 10px t.$shadow-strong;
+    }
+}
