@@ -106,11 +106,18 @@
         "info_text": "Juxt é unha comunidade de xogadores manexada polos usuarios onde podes interactuar con xente\narredor do mundo. Podes escribir ou debuxar publicacións en comunidades de xogos ou enviar mensaxes directamente aos teus amigos (aínda non dispoñíbel).",
         "rules": "Regras de Juxt",
         "welcome_text": "Juxtaposition é unha comunidade de xogadores que conecta xente de todo o mundo usando persoaxes Mii. Usa Juxtaposition para compartir as túas experiencias xogando e coñece a xente de todo o mundo.",
-        "analytics_text": "Juxtaposition utiliza Cloudflare Web Analytics para ver como os usuarios utilizan o noso servicio. Os datos recollidos inclúen máis non limitan ao tempo de visita, páxinas visitadas e tempo pasado no sito. Estos datos non están unidos a vostede en ningunha maneira, e non está usada para anuncios nosos ou de Cloudflare."
+        "analytics_text": "Juxtaposition utiliza Cloudflare Web Analytics para ver como os usuarios utilizan o noso servicio. Os datos recollidos inclúen máis non limitan ao tempo de visita, páxinas visitadas e tempo pasado no sito. Estos datos non están unidos a vostede en ningunha maneira, e non está usada para anuncios nosos ou de Cloudflare.",
+        "title": "Configuración de Juxtaposition"
     },
     "new_post": {
         "post_to": "Publicar a {{user}}",
-        "swearing": "A publicación non pode ter linguaxe explícito."
+        "swearing": "A publicación non pode ter linguaxe explícito.",
+        "automod_error": "A túa mensaxe contén texto que non se permite en Juxtaposition. Para mais información, visita https://preten.do/juxt-rules",
+        "new_post_short": "Publicar",
+        "content_placeholder": "Comparte a túa opinión nunha publicación a unha comunidade ou aos teus seguidores.",
+        "screenshots_coming_soon": "As capturas de pantalla aínda non están listas. Volta axiña!",
+        "painting_close": "Cancelar",
+        "painting_submit": "Aceptar"
     },
     "user_settings": {
         "profile_settings": "Axustes Do Perfil",
@@ -153,7 +160,8 @@
         "limited_from_posting": {
             "message": "Fuches Limitado a Postear.",
             "message_with_reason": "Fuches Limitado a Postear- Razón: \"{{reason}}\".",
-            "temporary": "Fuches Limitado a Postear ata {{until}}."
+            "temporary": "Fuches Limitado a Postear ata {{until}}.",
+            "footer": "Preme nesta mensaxe para ver o Código de Conduta de Juxtaposition. Se tes algunha pregunta, por favor, contacta cos moderadores no Foro de Pretendo Network {{banAppealUrl}}."
         }
     },
     "login": {
@@ -174,5 +182,58 @@
         "no_access": "Non estás autorizado a acceder a este aplicativo ({{code}})",
         "message_web": "Mira o actual <status>estado do servidor</status>.<newline/>Ou, <home>volve a páxina principal</home>",
         "error_details": "ID da Solicitude: {{id}}"
+    },
+    "friend_requests": {
+        "none": "Non tes solicitudes de amizade"
+    },
+    "post": {
+        "title": "Publicación de {{username}}",
+        "heading": "Publicar",
+        "yeahs_count/one": "<count/> persoa deulle un Yeah á publicación.",
+        "yeahs_count/multiple": "<count/> déronlle un Yeah á publicación.",
+        "reply_post": "Contestar",
+        "report_post": "Denunciar",
+        "delete_post": "Eliminar",
+        "removed": "Eliminouse a publicación.",
+        "removedBy": "Eliminado por",
+        "removedBySelf": "Autor",
+        "copy_link": "Copiar ligazón",
+        "sort_newest_first": "Ordenar por máis recentes",
+        "sort_oldest_first": "Ordenar por máis antigos",
+        "replies_heading": "Respostas"
+    },
+    "reporting": {
+        "title": "Denunciar publicación",
+        "submit": "Enviar denuncia",
+        "description": "Estas a piques de denunciar unha publicación que infrinxe o Código de Conducta de Juxtaposition. A denuncia só se enviará aos Moderadores de Juxtaposition, e non ao creador da publicación.",
+        "label": "Motivo:",
+        "additional_info_placeholder": "Insire comentarios ou información adicional",
+        "reason_personal_info": "Información persoal",
+        "reason_violence": "Contido violento",
+        "reason_inappropiate": "Conduta inaxeitada/nociva",
+        "reason_bullying": "Odio/Acoso",
+        "reason_advertising": "Publicidade",
+        "reason_nsfw": "Contido sexual",
+        "reason_piracy": "Piratería",
+        "reason_inappropiate_ingame": "Comportamento inaxeitado no xogo",
+        "reason_missing_images": "Faltan imaxes",
+        "reason_others": "Outros",
+        "reason_not_nice": "Ofensivo/Irrespectuoso/Odio (Regra 1)",
+        "reason_inappropriate": "Inaxeitado/Contido adulto (Regra 2)",
+        "reason_spam": "Spam/Autopromoción (Regra 3)",
+        "reason_offtopic": "Fóra de tema (Regra 4)",
+        "reason_piracy_new": "Piratería (Regra 5)",
+        "reason_exploits": "Abuso da API/Explotación de erros (Regra 8)",
+        "reason_drama": "Liortas (Regra 9)",
+        "reason_cheating": "Trampear en liña (Regra 10)",
+        "reason_personal_info_new": "Información persoal (Regra 12)",
+        "reason_politics": "Política (Regra 13)",
+        "reason_misinformation": "Desinformación/Malos consellos (Regra 14)",
+        "reason_impersonation": "Suplantación de identidade (Regra 15)"
+    },
+    "moderation": {
+        "title": "Moderación",
+        "silently_delete_post": "Eliminar discretamente",
+        "moderate_user": "Moderar usuario"
     }
 }
