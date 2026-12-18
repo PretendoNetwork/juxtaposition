@@ -161,7 +161,8 @@
             "message": "Fuches Limitado a Postear.",
             "message_with_reason": "Fuches Limitado a Postear- Razón: \"{{reason}}\".",
             "temporary": "Fuches Limitado a Postear ata {{until}}.",
-            "footer": "Preme nesta mensaxe para ver o Código de Conduta de Juxtaposition. Se tes algunha pregunta, por favor, contacta cos moderadores no Foro de Pretendo Network {{banAppealUrl}}."
+            "footer": "Preme nesta mensaxe para ver o Código de Conduta de Juxtaposition. Se tes algunha pregunta, por favor, contacta cos moderadores no Foro de Pretendo Network {{banAppealUrl}}.",
+            "temporary_with_reason": "Restrinxiusete a posibilidade de publicar ata {{until}}. Motivo: \"{{reason}}\"."
         }
     },
     "login": {
