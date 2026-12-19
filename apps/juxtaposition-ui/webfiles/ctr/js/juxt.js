@@ -1,14 +1,15 @@
 import '@/js/polyfills';
-import { initNewPostView } from '@/js/new-post-view';
-import { pjaxBack, pjaxCanGoBack, pjaxInit, pjaxLoadUrl, pjaxRefresh } from '@/js/pjax';
-import { initPostPageView, initYeahButton, initSpoilers } from '@/js/post';
-import { initToolbarConfigs } from '@/js/toolbar';
-import { GET, POST } from '@/js/xhr';
 import { initNavTabs } from '@/js/components/ui/CtrNavTabs';
 import { initSearchForm } from '@/js/components/ui/CtrSearchForm';
 import { islands } from '@/js/islands';
 import { checkboxIsland } from '@/js/islands/checkbox';
 import { ctabsIsland } from '@/js/islands/ctabs';
+import { spoilerIsland, yeahIsland } from '@/js/islands/CtrPostView';
+import { deletePostIsland } from '@/js/islands/postPageView';
+import { initNewPostView } from '@/js/new-post-view';
+import { pjaxBack, pjaxCanGoBack, pjaxInit, pjaxLoadUrl, pjaxRefresh } from '@/js/pjax';
+import { initToolbarConfigs } from '@/js/toolbar';
+import { GET, POST } from '@/js/xhr';
 
 setInterval(checkForUpdates, 30000);
 
@@ -49,8 +50,6 @@ export function initPosts() {
 			pjaxLoadUrl(e.currentTarget.getAttribute('data-href'), true);
 		});
 	}
-	initYeahButton(document);
-	initSpoilers(document);
 }
 
 function back() {
@@ -76,7 +75,6 @@ function initAll() {
 	initPosts();
 	initNewPostView();
 	initNavTabs();
-	initPostPageView();
 	initSearchForm();
 	checkForUpdates();
 	initToolbarConfigs();
@@ -176,5 +174,8 @@ document.addEventListener('error', (e) => {
 
 islands.register([
 	checkboxIsland,
-	ctabsIsland
+	ctabsIsland,
+	yeahIsland,
+	spoilerIsland,
+	deletePostIsland
 ]);

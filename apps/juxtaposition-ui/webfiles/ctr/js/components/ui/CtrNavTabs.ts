@@ -1,6 +1,7 @@
 import { GET } from '@/js/xhr';
 import { pjaxSetUrl, pjaxRefresh, pjaxCanGoBack } from '@/js/pjax';
 import { initPosts } from '@/js/juxt';
+import { islands } from '@/js/islands';
 
 function navTabsClick(this: HTMLElement, ev: Event): void {
 	/* Note: because we use ev.target here, the nav-tab can not have any HTML elements inside it.
@@ -19,7 +20,7 @@ function navTabsClick(this: HTMLElement, ev: Event): void {
 	clicked.classList.add('selected');
 
 	var targetSelector = this.getAttribute('data-nav-tabs')!;
-	var target = document.querySelector(targetSelector)!;
+	var target = document.querySelector(targetSelector) as HTMLElement;
 	var href = clicked.getAttribute('href')!;
 
 	GET(href + '?pjax=true', (xhr) => {
@@ -32,6 +33,7 @@ function navTabsClick(this: HTMLElement, ev: Event): void {
 		target.innerHTML = xhr.responseText;
 		pjaxSetUrl(href, true);
 		initPosts();
+		islands.loadPartial(target);
 		pjaxRefresh();
 		cave.transition_end();
 		if (pjaxCanGoBack()) {
