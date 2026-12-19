@@ -37,7 +37,7 @@ export function getLanguage(paramPack?: ParamPack | null): string | null {
 		8: 'NL',
 		9: 'PT',
 		10: 'RU',
-		11: 'ZH'
+		11: 'TW'
 	};
 
 	return languageIdMap[paramPack.language_id] ?? null;
