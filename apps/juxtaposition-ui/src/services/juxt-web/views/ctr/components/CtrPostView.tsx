@@ -41,6 +41,7 @@ function CtrPostScreenshot(props: PostScreenshotProps): ReactNode {
 export function CtrPostView(props: PostViewProps): ReactNode {
 	const url = useUrl();
 	const user = useUser();
+	const isModerator = user.perms.moderator;
 
 	const post = props.post;
 	const hasYeahed = post.yeahsBy.some(v => v.pid === user.pid);
@@ -115,9 +116,14 @@ export function CtrPostView(props: PostViewProps): ReactNode {
 					<div className="post-buttons-box">
 						<CtrButton type="post-action" sprite="sp-heart" selected={hasYeahed} data-button-yeah-post={post.id} />
 						<span className="caption yeah-count" id={`count-${post.id}`}>{post.stats.empathyCount}</span>
-						{props.isReply && post.author.pid !== user.pid
+						{props.isReply && post.author.pid !== user.pid && !isModerator
 							? (
 									<CtrButton type="post-action" sprite="sp-flag" href={`/posts/${post.id}/report`} />
+								)
+							: null}
+						{props.isReply && (post.author.pid === user.pid || isModerator)
+							? (
+									<CtrButton type="post-action" sprite="sp-trash" data-button-delete-post={post.id} />
 								)
 							: null}
 

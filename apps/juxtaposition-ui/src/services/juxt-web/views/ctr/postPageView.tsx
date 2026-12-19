@@ -58,7 +58,7 @@ export function CtrPostPageView(props: PostPageViewProps): ReactNode {
 						<CtrPostView post={post} userContent={props.userContent} isMainPost />
 					</div>
 					{props.replies.map(replyPost => (
-						<CtrPostView key={post.id} post={replyPost} userContent={props.userContent} isReply />
+						<CtrPostView key={replyPost.id} post={replyPost} userContent={props.userContent} isReply />
 					))}
 				</div>
 			</CtrPageBody>
