@@ -1,8 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#ffffff" viewBox="0 0 256 256">
-    <rect width="256" height="256" fill="none" />
-    <line x1="152" y1="108" x2="184" y2="108" fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="16" />
-    <line x1="72" y1="108" x2="104" y2="108" fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="16" />
-    <line x1="88" y1="92" x2="88" y2="124" fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="16" />
-    <path d="M172,55.7,84,56A52.1,52.1,0,0,0,32.8,99h0L16.4,183.1a28,28,0,0,0,47.4,24.7h0L107,160l65-.3a52,52,0,1,0,0-104Z" fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="16" />
-    <path d="M223.2,98.7l16.4,84.4a28,28,0,0,1-47.4,24.7h0l-43.2-48" fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="16" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="24" d="m223.2 98.7 16.4 84.4a28 28 0 0 1-47.4 24.7v0l-43.2-48m3-51.8h32m-112 0h32M88 92v32m84-68.3L84 56a52.1 52.1 0 0 0-51.2 43v0l-16.4 84.1a28 28 0 0 0 47.4 24.7v0L107 160l65-.3a52 52 0 1 0 0-104"/></svg>

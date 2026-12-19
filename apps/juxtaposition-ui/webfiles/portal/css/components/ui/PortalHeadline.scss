@@ -1,0 +1,33 @@
+@use "../../theme" as t;
+@use "sass:color";
+
+.headline {
+    -webkit-box-sizing: border-box;
+    /* Vertical center, full width */
+    display:-webkit-box;
+    -webkit-box-align:center;
+
+    height: 60px;
+
+    /* -20px hang into border area. TODO sucks lol */
+    padding: 0 20px;
+    margin: 0 -20px 10px;
+
+    color: t.$headline-text;
+    border-radius:10px;
+    
+    background:
+        -webkit-linear-gradient(
+            left,
+            t.$headline-primary-background 20%,
+            color.change(t.$headline-primary-background, $alpha: 0)),
+        url(@/images/headline.inline.svg) 30px;
+    &.green {
+        background:
+            -webkit-linear-gradient(
+                left,
+                t.$headline-secondary-background 20%,
+                color.change(t.$headline-secondary-background, $alpha: 0)),
+            url(@/images/headline-green.inline.svg) 30px;
+    }
+}

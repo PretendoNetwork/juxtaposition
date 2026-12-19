@@ -28,9 +28,10 @@ type PortalUIIcon = keyof typeof icons;
 
 export type PortalUIIconProps = {
 	name: PortalUIIcon;
+	className?: string;
 };
 
 export function PortalUIIcon(props: PortalUIIconProps): ReactNode {
 	const iconHtml = icons[props.name];
-	return <span style={{ lineHeight: '0.7' }} dangerouslySetInnerHTML={{ __html: iconHtml }} />;
+	return <span className={props.className} style={{ lineHeight: '0.7' }} dangerouslySetInnerHTML={{ __html: iconHtml }} />;
 }
