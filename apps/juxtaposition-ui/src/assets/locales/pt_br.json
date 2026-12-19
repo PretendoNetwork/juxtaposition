@@ -22,7 +22,9 @@
         "search": "Pesquisar...",
         "global_feed_short": "Global",
         "people_feed": "Feed de Pessoas",
-        "people_feed_short": "Pessoas"
+        "people_feed_short": "Pessoas",
+        "load_more": "Carregar mais",
+        "system_message": "Mensagem do sistema"
     },
     "all_communities": {
         "text": "Todas as comunidades",
@@ -40,7 +42,8 @@
         "related": "Comunidades Relacionadas",
         "related_to": "{{community}} Comunidades Relacionadas",
         "closed": "Esta comunidade está fechada para novas postagens.",
-        "related_short": "Relacionado"
+        "related_short": "Relacionado",
+        "description": "Sobre essa comunidade"
     },
     "user_page": {
         "country": "País",
@@ -71,7 +74,8 @@
         "save_action": "Salvar Configurações",
         "gdpr_download": "Fazer download dos Dados do Usuário",
         "gdpr_download_action": "Download",
-        "show_profile": "Mostrar Perfil para visitantes"
+        "show_profile": "Mostrar Perfil para visitantes",
+        "notify_reply": "Mostrar notificações de respostas/comentários"
     },
     "activity_feed": {
         "empty": "Isto está muito vazio. Começe a seguir alguém!"
@@ -188,7 +192,10 @@
         "copy_link": "Copiar link",
         "sort_newest_first": "Ordenar por mais recente",
         "sort_oldest_first": "Ordenar por mais antigo",
-        "replies_heading": "Respostas"
+        "replies_heading": "Respostas",
+        "spoiler_label": "Spoilers",
+        "removedBy": "Removido por",
+        "removedBySelf": "Autor"
     },
     "reporting": {
         "title": "Reportar Postagem",
