@@ -13,7 +13,18 @@
         "user_page": "Páxina de usuario",
         "yeahs": "Guay",
         "more_posts": "Cargar máis publicacións",
-        "no_posts": "Non hai publicacións"
+        "no_posts": "Non hai publicacións",
+        "my_feed": "Meu Feed",
+        "global_feed": "Feed Global",
+        "global_feed_short": "Global",
+        "people_feed": "Feed de Usuarios",
+        "people_feed_short": "Xente",
+        "friend_requests": "Solicitudes de Amizade",
+        "updates": "Actualizacións",
+        "load_more": "Cargar Máis",
+        "search": "Buscar...",
+        "system_message": "Mensaxe do Sistema",
+        "mascot_name": "Ancho de Banda"
     },
     "all_communities": {
         "text": "Todas as comunidades",
@@ -24,19 +35,36 @@
         "followers": "Seguidores",
         "posts": "Publicacións",
         "tags": "Etiquetas",
-        "recent": "Mensaxes recentes",
-        "popular": "Publicacións populares"
+        "recent": "Recente",
+        "popular": "Popular",
+        "related": "Relacionado",
+        "related_short": "Relacionado",
+        "related_to": "{{community}} Relacionado",
+        "closed": "Esta comunidade está pechada a novas publicacións.",
+        "description": "Sobre esta Comunidade",
+        "followers_count": "{{count}} seguidores",
+        "tags_not_applicable": "N/A"
     },
     "user_page": {
-        "country": "Pais",
-        "game_experience": "Experiencia de xogo",
+        "country": "País",
+        "game_experience": "Experiencia de Xogo",
         "posts": "Publicacións",
         "friends": "Amigos",
         "following": "Seguindo",
         "followers": "Seguidores",
-        "follow_user": "Segue",
+        "follow_user": "Seguir",
         "birthday": "Aniversario",
-        "following_user": "Seguindo"
+        "following_user": "Seguindo",
+        "game_experience_unknown": "Descoñecido",
+        "settings": "Axustes",
+        "friend_requests": "Solicitudes",
+        "deleted": "Usuario Eliminado",
+        "banned": "Usuario Vetado",
+        "not_found": "O Usuario non existe",
+        "tester_tag": "Probador",
+        "supporter_tag": "Colaborador",
+        "moderator_tag": "Moderador",
+        "developer_tag": "Desarrollador"
     },
     "language": "Galego",
     "setup": {
@@ -78,22 +106,135 @@
         "info_text": "Juxt é unha comunidade de xogadores manexada polos usuarios onde podes interactuar con xente\narredor do mundo. Podes escribir ou debuxar publicacións en comunidades de xogos ou enviar mensaxes directamente aos teus amigos (aínda non dispoñíbel).",
         "rules": "Regras de Juxt",
         "welcome_text": "Juxtaposition é unha comunidade de xogadores que conecta xente de todo o mundo usando persoaxes Mii. Usa Juxtaposition para compartir as túas experiencias xogando e coñece a xente de todo o mundo.",
-        "analytics_text": "Juxtaposition utiliza Cloudflare Web Analytics para ver como os usuarios utilizan o noso servicio. Os datos recollidos inclúen máis non limitan ao tempo de visita, páxinas visitadas e tempo pasado no sito. Estos datos non están unidos a vostede en ningunha maneira, e non está usada para anuncios nosos ou de Cloudflare."
+        "analytics_text": "Juxtaposition utiliza Cloudflare Web Analytics para ver como os usuarios utilizan o noso servicio. Os datos recollidos inclúen máis non limitan ao tempo de visita, páxinas visitadas e tempo pasado no sito. Estos datos non están unidos a vostede en ningunha maneira, e non está usada para anuncios nosos ou de Cloudflare.",
+        "title": "Configuración de Juxtaposition"
     },
     "new_post": {
         "post_to": "Publicar a {{user}}",
-        "swearing": "A publicación non pode ter linguaxe explícito."
+        "swearing": "A publicación non pode ter linguaxe explícito.",
+        "automod_error": "A túa mensaxe contén texto que non se permite en Juxtaposition. Para mais información, visita https://preten.do/juxt-rules",
+        "new_post_short": "Publicar",
+        "content_placeholder": "Comparte a túa opinión nunha publicación a unha comunidade ou aos teus seguidores.",
+        "screenshots_coming_soon": "As capturas de pantalla aínda non están listas. Volta axiña!",
+        "painting_close": "Cancelar",
+        "painting_submit": "Aceptar"
     },
     "user_settings": {
         "profile_settings": "Axustes Do Perfil",
         "show_country": "Amosar País no Perfil",
         "show_birthday": "Amosar Aniversario no Perfil",
-        "show_game": "Amosar Experiencia En Xogos no Perfil"
+        "show_game": "Amosar Experiencia En Xogos no Perfil",
+        "show_profile": "Ensinar Perfil a invitados",
+        "notify_empathy": "Amosar notificacións de Mola!",
+        "notify_follows": "Amosar Notificacións de Seguimento",
+        "notify_reply": "Amosar Contestación/Notificación de Comentarios",
+        "save_action": "Gardar Axustes",
+        "gdpr_download": "Descargar Datos do Usuario",
+        "gdpr_download_action": "Descargar"
     },
     "activity_feed": {
         "empty": "Está baleiro aiquí. Proba a seguir a alguén!"
     },
     "notifications": {
-        "none": "Sen notificacións."
+        "none": "Sen notificacións.",
+        "new_follower": {
+            "message/one": "<follower_one /> seguíuche!",
+            "message/two": "<follower_one />, <follower_two /> seguíronche!",
+            "message/three": "<follower_one />, <follower_two /> e {{count_other}} outro seguíronche!",
+            "message/multiple": "<follower_one />, <follower_two /> e outros {{count_other}} seguíronche!"
+        },
+        "new_empathy": {
+            "message/one": "<empathy_one /> deulle a o teu post un Mola!",
+            "message/two": "<empathy_one />, <empathy_two /> déronlle ao teu post un Mola!",
+            "message/three": "<empathy_one />, <empathy_two /> e {{count_other}} máis déronlle ao teu post un Mola!",
+            "message/multiple": "<empathy_one />, <empathy_two /> e {{count_other}} máis déronlle ao teu post un Mola!"
+        },
+        "new_reply": "<reply_author /> comentou no teu post!",
+        "post_deleted": {
+            "post_removed": "Teu post \"{{postId}}\" foi eliminado.",
+            "post_removed_for_reason": "Teu post \"{{postId}}\" foi eliminado pola seguinte razón: \"{{reason}}\".",
+            "comment_removed": "Teu comentario \"{{postId}}\" foi eliminado.",
+            "comment_removed_for_reason": "Teu comentario \"{{postId}}\" foi eliminado pola seguinte razón: \"{{reason}}\".",
+            "footer": "Clica nesta mensaxe para ver o Código de Conducta de Juxtaposition. Se tés algunha pregunta, por favor contacta os moderadores no Foro de Pretendo Network {{contactModsUrl}}."
+        },
+        "limited_from_posting": {
+            "message": "Fuches Limitado a Postear.",
+            "message_with_reason": "Fuches Limitado a Postear- Razón: \"{{reason}}\".",
+            "temporary": "Fuches Limitado a Postear ata {{until}}.",
+            "footer": "Preme nesta mensaxe para ver o Código de Conduta de Juxtaposition. Se tes algunha pregunta, por favor, contacta cos moderadores no Foro de Pretendo Network {{banAppealUrl}}.",
+            "temporary_with_reason": "Restrinxiusete a posibilidade de publicar ata {{until}}. Motivo: \"{{reason}}\"."
+        }
+    },
+    "login": {
+        "title": "Inicio de Sesión en Juxtaposition",
+        "heading": "Rexistro en Juxtaposition",
+        "sub_title": "Introduce os datos da túa conta debaixo",
+        "username": "Nome de usuario",
+        "password": "Contrasinal",
+        "forgot_password": "Olvidaches o teu contrasinal?",
+        "no_account": "Non tes unha conta?",
+        "login_action": "Iniciar Sesión",
+        "no_account_setup": "A Creación de Conta só está dispoñíbel cando tes vinculada unha Wii U ou 3DS."
+    },
+    "error": {
+        "title": "Erro {{code}}",
+        "heading": "Erro {{code}}: {{message}}",
+        "message": "Ups! Parece que non puidemos atopar a páxina que estás a buscar.<newline/>Comproba o enlace ou inténtao de novo máis tarde",
+        "no_access": "Non estás autorizado a acceder a este aplicativo ({{code}})",
+        "message_web": "Mira o actual <status>estado do servidor</status>.<newline/>Ou, <home>volve a páxina principal</home>",
+        "error_details": "ID da Solicitude: {{id}}"
+    },
+    "friend_requests": {
+        "none": "Non tes solicitudes de amizade"
+    },
+    "post": {
+        "title": "Publicación de {{username}}",
+        "heading": "Publicar",
+        "yeahs_count/one": "<count/> persoa deulle un Yeah á publicación.",
+        "yeahs_count/multiple": "<count/> déronlle un Yeah á publicación.",
+        "reply_post": "Contestar",
+        "report_post": "Denunciar",
+        "delete_post": "Eliminar",
+        "removed": "Eliminouse a publicación.",
+        "removedBy": "Eliminado por",
+        "removedBySelf": "Autor",
+        "copy_link": "Copiar ligazón",
+        "sort_newest_first": "Ordenar por máis recentes",
+        "sort_oldest_first": "Ordenar por máis antigos",
+        "replies_heading": "Respostas"
+    },
+    "reporting": {
+        "title": "Denunciar publicación",
+        "submit": "Enviar denuncia",
+        "description": "Estas a piques de denunciar unha publicación que infrinxe o Código de Conducta de Juxtaposition. A denuncia só se enviará aos Moderadores de Juxtaposition, e non ao creador da publicación.",
+        "label": "Motivo:",
+        "additional_info_placeholder": "Insire comentarios ou información adicional",
+        "reason_personal_info": "Información persoal",
+        "reason_violence": "Contido violento",
+        "reason_inappropiate": "Conduta inaxeitada/nociva",
+        "reason_bullying": "Odio/Acoso",
+        "reason_advertising": "Publicidade",
+        "reason_nsfw": "Contido sexual",
+        "reason_piracy": "Piratería",
+        "reason_inappropiate_ingame": "Comportamento inaxeitado no xogo",
+        "reason_missing_images": "Faltan imaxes",
+        "reason_others": "Outros",
+        "reason_not_nice": "Ofensivo/Irrespectuoso/Odio (Regra 1)",
+        "reason_inappropriate": "Inaxeitado/Contido adulto (Regra 2)",
+        "reason_spam": "Spam/Autopromoción (Regra 3)",
+        "reason_offtopic": "Fóra de tema (Regra 4)",
+        "reason_piracy_new": "Piratería (Regra 5)",
+        "reason_exploits": "Abuso da API/Explotación de erros (Regra 8)",
+        "reason_drama": "Liortas (Regra 9)",
+        "reason_cheating": "Trampear en liña (Regra 10)",
+        "reason_personal_info_new": "Información persoal (Regra 12)",
+        "reason_politics": "Política (Regra 13)",
+        "reason_misinformation": "Desinformación/Malos consellos (Regra 14)",
+        "reason_impersonation": "Suplantación de identidade (Regra 15)"
+    },
+    "moderation": {
+        "title": "Moderación",
+        "silently_delete_post": "Eliminar discretamente",
+        "moderate_user": "Moderar usuario"
     }
 }

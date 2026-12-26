@@ -38,7 +38,8 @@
         "analytics_text": "Juxtaposition använder Cloudflare Web Analytics för att spåra hur användare använder vår tjänst. Datan som samlas in omfattar men är inte begränsad till din tidpunkt av besök, sidor du besökt, och tid spenderad på sidan. Den är datan är inte knuten dig på något sätt, och är inte använd för annonser av oss eller Cloudflare.",
         "ready_text": "Kolla först in några samhällen och se vad personer från runt om världen gör inlägg om. Ta det här tillfället att göra dig bekant med Juxt. Du kanske gör några nya upptäckter längs vägen!",
         "experience": "Spelupplevelse",
-        "done_button": "Nu Kör Vi!"
+        "done_button": "Nu Kör Vi!",
+        "title": "Konfigurera Juxtaposition"
     },
     "language": "Svenska",
     "global": {
@@ -55,7 +56,18 @@
         "no_posts": "Inga Inlägg",
         "yeahs": "Ja:n",
         "private": "Privat",
-        "more_posts": "Ladda Mer Inlägg"
+        "more_posts": "Ladda Mer Inlägg",
+        "my_feed": "Mitt flöde",
+        "global_feed": "Globalt flöde",
+        "friend_requests": "Vänförfrågningar",
+        "updates": "Uppdateringar",
+        "search": "Sök …",
+        "global_feed_short": "Globalt",
+        "people_feed": "Personflöde",
+        "people_feed_short": "Personer",
+        "system_message": "Systemmeddelande",
+        "mascot_name": "Bandbredd",
+        "load_more": "Läs in fler"
     },
     "all_communities": {
         "text": "Alla Gemenskap",
@@ -66,14 +78,28 @@
         "show_game": "Visa spelupplevelse på Profil",
         "profile_settings": "Profilinställningar",
         "show_birthday": "Visa Födelsedag på Profil",
-        "show_country": "Visa Land på Profil"
+        "show_country": "Visa Land på Profil",
+        "save_action": "Spara inställningar",
+        "gdpr_download": "Hämta användardata",
+        "gdpr_download_action": "Hämta",
+        "show_profile": "Visa profilen för gäster",
+        "notify_empathy": "Visa Yeah!-aviseringar",
+        "notify_follows": "Visa följningsaviseringar",
+        "notify_reply": "Visa aviseringar om svar och kommentarer"
     },
     "community": {
         "tags": "Taggar",
         "posts": "Inlägg",
         "followers": "Följare",
         "popular": "Populära Inlägg",
-        "recent": "Nyligen Skapade Inlägg"
+        "recent": "Nyligen Skapade Inlägg",
+        "followers_count": "{{count}} följare",
+        "tags_not_applicable": "Ej tillämpligt",
+        "related": "Relaterade gemenskaper",
+        "related_to": "Gemenskaper relaterade till {{community}}",
+        "closed": "Den här gemenskapen är stängd för nya inlägg.",
+        "related_short": "Relaterade",
+        "description": "Om den här gemenskapen"
     },
     "user_page": {
         "country": "Land",
@@ -84,16 +110,139 @@
         "following": "Följer",
         "followers": "Följare",
         "follow_user": "Följa",
-        "following_user": "Följer"
+        "following_user": "Följer",
+        "game_experience_unknown": "Okänd",
+        "settings": "Inställningar",
+        "deleted": "Raderad användare",
+        "banned": "Avstängd användare",
+        "friend_requests": "Förfrågningar",
+        "not_found": "Användaren finns inte",
+        "tester_tag": "Testare",
+        "supporter_tag": "Stödmedlem",
+        "moderator_tag": "Moderator",
+        "developer_tag": "Utvecklare"
     },
     "new_post": {
         "swearing": "Inlägg kan inte innehålla olämpligt språk.",
-        "post_to": "Publicera inlägg till {{user}}"
+        "post_to": "Publicera inlägg till {{user}}",
+        "new_post_short": "Publicera",
+        "content_placeholder": "Dela dina tankar i ett inlägg till en gemenskap eller dina följare.",
+        "screenshots_coming_soon": "Skärmbilderna är inte klara ännu. Titta in igen snart!",
+        "no_screenshot": "Ingen skärmbild",
+        "spoiler_label": "Spoiler",
+        "painting_close": "Avbryt",
+        "painting_submit": "OK",
+        "automod_error": "Ditt inlägg innehåller text som inte är tillåten på Juxtaposition. Mer information finns på https://preten.do/juxt-rules"
     },
     "notifications": {
-        "none": "Inga notifikationer."
+        "none": "Inga notifikationer.",
+        "new_follower": {
+            "message/one": "<follower_one /> följer dig nu!",
+            "message/two": "<follower_one />, <follower_two /> följer dig nu!",
+            "message/three": "<follower_one />, <follower_two /> och {{count_other}} annan följer dig nu!",
+            "message/multiple": "<follower_one />, <follower_two /> och {{count_other}} andra följer dig nu!"
+        },
+        "post_deleted": {
+            "post_removed": "Ditt inlägg \"{{postId}}\" har tagits bort.",
+            "post_removed_for_reason": "Ditt inlägg \"{{postId}}\" har tagits bort av följande skäl: \"{{reason}}\".",
+            "comment_removed": "Din kommentar \"{{postId}}\" har tagits bort.",
+            "comment_removed_for_reason": "Din kommentar \"{{postId}}\" har tagits bort av följande skäl: \"{{reason}}\".",
+            "footer": "Klicka på meddelandet för att läsa Juxtapositions uppförandekod. Kontakta moderatorerna på Pretendo Networks forum ({{contactModsUrl}}) om du har frågor."
+        },
+        "limited_from_posting": {
+            "message": "Din möjlighet att publicera inlägg har begränsats.",
+            "message_with_reason": "Din möjlighet att publicera inlägg har begränsats. Orsak: \"{{reason}}\".",
+            "temporary": "Din möjlighet att publicera inlägg har begränsats till {{until}}.",
+            "temporary_with_reason": "Din möjlighet att publicera inlägg har begränsats till {{until}}. Orsak: \"{{reason}}\".",
+            "footer": "Klicka på meddelandet för att läsa Juxtapositions uppförandekod. Kontakta moderatorerna på Pretendo Networks forum ({{banAppealUrl}}) om du har frågor."
+        },
+        "new_empathy": {
+            "message/one": "<empathy_one /> gav ditt inlägg en Yeah!",
+            "message/two": "<empathy_one />, <empathy_two /> gav ditt inlägg en Yeah!",
+            "message/three": "<empathy_one />, <empathy_two /> och {{count_other}} annan gav ditt inlägg en Yeah!",
+            "message/multiple": "<empathy_one />, <empathy_two /> och {{count_other}} andra gav ditt inlägg en Yeah!"
+        },
+        "new_reply": "<reply_author /> kommenterade ditt inlägg!"
     },
     "activity_feed": {
         "empty": "Det är tomt här. Försök att följa någon!"
+    },
+    "login": {
+        "title": "Logga in på Juxtaposition",
+        "heading": "Logga in på Juxtaposition",
+        "sub_title": "Ange dina kontouppgifter nedan",
+        "username": "Användarnamn",
+        "password": "Lösenord",
+        "forgot_password": "Glömt lösenordet?",
+        "no_account": "Har du inget konto?",
+        "login_action": "Logga in",
+        "no_account_setup": "Du kan bara skapa ett konto om du har en länkad Wii U eller 3DS."
+    },
+    "error": {
+        "title": "Fel {{code}}",
+        "heading": "Fel {{code}}: {{message}}",
+        "message": "Hoppsan! Vi kunde inte hitta sidan du söker.<newline/>Kontrollera länken eller försök igen senare",
+        "no_access": "Du har inte behörighet att använda appen ({{code}})",
+        "message_web": "Visa aktuell <status>serverstatus</status>.<newline/>Eller <home>gå tillbaka till startsidan</home>",
+        "error_details": "Begärans ID: {{id}}"
+    },
+    "friend_requests": {
+        "none": "Inga vänförfrågningar"
+    },
+    "post": {
+        "title": "Inlägg av {{username}}",
+        "heading": "Inlägg",
+        "yeahs_count/one": "<count/> person gav det här inlägget en Yeah.",
+        "yeahs_count/multiple": "<count/> personer gav det här inlägget en Yeah.",
+        "show_spoiler": "Visa spoiler",
+        "reply_post": "Svara",
+        "report_post": "Anmäl inlägg",
+        "delete_post": "Radera inlägg",
+        "removed": "Inlägget har tagits bort.",
+        "copy_link": "Kopiera länk",
+        "sort_newest_first": "Sortera efter nyaste",
+        "sort_oldest_first": "Sortera efter äldsta",
+        "replies_heading": "Svar",
+        "spoiler_label": "Spoilers",
+        "removedBy": "Borttaget av",
+        "removedBySelf": "författare"
+    },
+    "reporting": {
+        "title": "Anmäl inlägg",
+        "submit": "Skicka anmälan",
+        "description": "Du är på väg att anmäla ett inlägg som bryter mot Juxtapositions uppförandekod. Anmälan skickas bara till Juxtapositions moderatorer och inte till den som skapade inlägget.",
+        "label": "Orsak:",
+        "additional_info_placeholder": "Ange ytterligare kommentarer eller information",
+        "reason_spoiler": "Spoiler",
+        "reason_personal_info": "Personuppgifter",
+        "reason_violence": "Våldsamt innehåll",
+        "reason_inappropiate": "Olämpligt/skadligt beteende",
+        "reason_bullying": "Hat/mobbning",
+        "reason_advertising": "Reklam",
+        "reason_nsfw": "Sexuellt explicit innehåll",
+        "reason_piracy": "Piratkopiering",
+        "reason_inappropiate_ingame": "Olämpligt beteende i spelet",
+        "reason_missing_images": "Saknade bilder",
+        "reason_others": "Annat",
+        "reason_not_nice": "Elakhet/oartighet/hat (regel 1)",
+        "reason_inappropriate": "Olämpligt/olämpligt för arbetsplatsen (regel 2)",
+        "reason_spam": "Skräppost/själv­promovering (regel 3)",
+        "reason_offtopic": "Utanför ämnet (regel 4)",
+        "reason_piracy_new": "Piratkopiering (regel 5)",
+        "reason_exploits": "Missbruk av API/utnyttjande av buggar (regel 8)",
+        "reason_drama": "Drama (regel 9)",
+        "reason_cheating": "Fusk online (regel 10)",
+        "reason_spoiler_new": "Spoiler (regel 11)",
+        "reason_personal_info_new": "Personuppgifter (regel 12)",
+        "reason_politics": "Politik (regel 13)",
+        "reason_misinformation": "Felaktig information/dåliga råd (regel 14)",
+        "reason_impersonation": "Identitetsbedrägeri (regel 15)"
+    },
+    "moderation": {
+        "title": "Moderering",
+        "silently_delete_post": "Radera tyst",
+        "moderate_user": "Moderera användare",
+        "mark_as_spoiler": "Markera som spoiler",
+        "mark_as_not_spoiler": "Ta bort spoilermarkering"
     }
 }
