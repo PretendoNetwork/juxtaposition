@@ -35,23 +35,6 @@ cave.toolbar_setCallback(5, function () {
 });
 cave.toolbar_setCallback(8, function () { });
 
-export function initPosts() {
-	var els = document.querySelectorAll('.post-content[data-href]');
-	if (!els) {
-		return;
-	}
-	for (var i = 0; i < els.length; i++) {
-		els[i].addEventListener('click', function (e) {
-			// Prevent click event from happening if click target was in a link
-			if (e.target.closest('a[data-pjax]')) {
-				return;
-			}
-
-			pjaxLoadUrl(e.currentTarget.getAttribute('data-href'), true);
-		});
-	}
-}
-
 function back() {
 	if (!pjaxCanGoBack()) {
 		cave.toolbar_setButtonType(0);
@@ -71,7 +54,6 @@ function stopLoading() {
 }
 
 function initAll() {
-	initPosts();
 	initNewPostView();
 	checkForUpdates();
 	initToolbarConfigs();
@@ -119,7 +101,7 @@ window.follow = follow;
 
 document.addEventListener('DOMContentLoaded', function () {
 	pjaxInit({
-		elements: 'a[data-pjax]',
+		elements: ['a[data-pjax]', '[data-href]'],
 		selectors: ['title', '#body']
 	});
 	console.debug('Pjax initialized.');

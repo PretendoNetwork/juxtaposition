@@ -1,6 +1,5 @@
 import { GET } from '@/js/xhr';
 import { pjaxSetUrl, pjaxRefresh, pjaxCanGoBack } from '@/js/pjax';
-import { initPosts } from '@/js/juxt';
 import { islands } from '@/js/islands';
 import { createIsland } from '@common/js/island';
 
@@ -33,7 +32,6 @@ function navTabsClick(this: HTMLElement, ev: Event): void {
 
 		target.innerHTML = xhr.responseText;
 		pjaxSetUrl(href, true);
-		initPosts();
 		islands.loadPartial(target);
 		pjaxRefresh();
 		cave.transition_end();
