@@ -1,5 +1,5 @@
 {
-    "language": "Korean",
+    "language": "한국어",
     "global": {
         "user_page": "사용자 페이지",
         "activity_feed": "활동 피드",
@@ -14,7 +14,18 @@
         "close": "닫기",
         "save": "저장",
         "exit": "나가기",
-        "next": "다음"
+        "next": "다음",
+        "my_feed": "내 피드",
+        "global_feed": "글로벌 피드",
+        "global_feed_short": "글로벌",
+        "people_feed": "팔로우한 피드",
+        "people_feed_short": "팔로우 피드",
+        "friend_requests": "친구 요청",
+        "updates": "업데이트",
+        "load_more": "더 불러오기",
+        "search": "검색...",
+        "system_message": "시스템 메시지",
+        "mascot_name": "대역폭"
     },
     "all_communities": {
         "text": "모든 커뮤니티",
@@ -29,7 +40,11 @@
         "popular": "인기 게시물",
         "related": "관련된 커뮤니티",
         "related_to": "{{community}}에 관련된 커뮤니티",
-        "closed": "이 커뮤니티는 더 이상 새로운 게시글을 받지 않습니다."
+        "closed": "이 커뮤니티는 더 이상 새로운 게시글을 받지 않습니다.",
+        "followers_count": "팔로워 {{count}}명",
+        "tags_not_applicable": "태그 없음",
+        "related_short": "관련 글",
+        "description": "이 커뮤니티에 대하여"
     },
     "user_page": {
         "country": "국가",
@@ -45,7 +60,12 @@
         "game_experience_unknown": "알 수 없음",
         "settings": "설정",
         "deleted": "삭제된 유저",
-        "banned": "정지된 유저"
+        "banned": "정지된 유저",
+        "not_found": "존재하지 않거나 탈퇴한 사용자입니다",
+        "tester_tag": "테스터",
+        "supporter_tag": "서포터",
+        "moderator_tag": "관리자",
+        "developer_tag": "개발자"
     },
     "user_settings": {
         "profile_settings": "프로필 설정",
@@ -54,7 +74,11 @@
         "show_game": "프로필에 게임 경험 표시",
         "save_action": "설정 저장",
         "gdpr_download": "유저 데이터 다운로드",
-        "gdpr_download_action": "다운로드"
+        "gdpr_download_action": "다운로드",
+        "show_profile": "로그인하지 않은 사용자에게 프로필 공개",
+        "notify_empathy": "Yeah! 알림 표시",
+        "notify_follows": "팔로우 알림 표시",
+        "notify_reply": "답글 및 댓글 알림 표시"
     },
     "activity_feed": {
         "empty": "아무도 없네요. 누군가를 팔로우 해 보세요!"
@@ -62,10 +86,31 @@
     "notifications": {
         "none": "알림 없음.",
         "new_follower": {
-            "message/one": "<follower_one />이(가) 당신을 팔로우했어요!",
-            "message/two": "<follower_one />, <follower_two />이(가) 당신을 팔로우했어요!",
+            "message/one": "<follower_one /> 이(가) 당신을 팔로우했어요!",
+            "message/two": "<follower_one />, <follower_two /> 이(가) 당신을 팔로우했어요!",
             "message/three": "<follower_one />, <follower_two />, 그리고 {{count_other}}명이 당신을 팔로우했어요!",
             "message/multiple": "<follower_one />, <follower_two />, 그리고 {{count_other}}명이 당신을 팔로우했어요!"
+        },
+        "new_empathy": {
+            "message/one": "<empathy_one /> 님이 당신의 게시글에 Yeah! 를 눌렀습니다!",
+            "message/two": "<empathy_one /> 님과 <empathy_two /> 님이 당신의 게시글에 Yeah!를 눌렀습니다!",
+            "message/three": "<empathy_one /> 님, <empathy_two /> 님 외 {{count_other}} 명이 당신의 게시글에 Yeah!를 눌렀습니다!",
+            "message/multiple": "<empathy_one /> 님, <empathy_two /> 님 외 {{count_other}} 명이 당신의 게시글에 Yeah!를 눌렀습니다!"
+        },
+        "new_reply": "<reply_author /> 님이 당신의 게시글에 댓글을 남겼습니다!",
+        "post_deleted": {
+            "post_removed": "당신의 게시글 \"{{postId}}\"이(가) 삭제되었습니다.",
+            "post_removed_for_reason": "당신의 게시글 \"{{postId}}\"이(가) \"{{reason}}\" 사유로 삭제되었습니다.",
+            "comment_removed": "당신의 댓글 \"{{postId}}\"이(가) 삭제되었습니다.",
+            "comment_removed_for_reason": "당신의 댓글 \"{{postId}}\"이(가) \"{{reason}}\" 사유로 삭제되었습니다.",
+            "footer": "Juxtaposition 커뮤니티 가이드라인을 보려면 이 메시지를 클릭하세요. 문의 사항이 있다면 Pretendo Network 포럼({{contactModsUrl}})의 모더레이터에게 연락해 주세요."
+        },
+        "limited_from_posting": {
+            "message": "게시물 작성이 제한되었습니다.",
+            "message_with_reason": "게시물 작성이 제한되었습니다. 사유: \"{{reason}}\".",
+            "temporary": "{{until}}까지 게시물 작성이 제한되었습니다.",
+            "temporary_with_reason": "{{until}}까지 게시물 작성이 제한되었습니다. 사유: \"{{reason}}\".",
+            "footer": "Juxtaposition 커뮤니티 가이드라인을 보려면 이 메시지를 클릭하세요. 문의 사항이 있다면 Pretendo Network 포럼({{banAppealUrl}})의 모더레이터에게 연락해 주세요."
         }
     },
     "new_post": {
@@ -128,14 +173,20 @@
     "post": {
         "title": "{{username}}이(가) 쓴 글",
         "heading": "게시물",
-        "yeahs_count/one": "<count/>명의 사람들이 이 게시물에 그렇지를 보냈습니다.",
-        "yeahs_count/multiple": "<count/>명의 사람들이 이 게시물에 그렇지를 보냈습니다.",
+        "yeahs_count/one": "<count/> 명의 사람들이 이 게시물에 그렇지를 보냈습니다.",
+        "yeahs_count/multiple": "<count/> 명의 사람들이 이 게시물에 그렇지를 보냈습니다.",
         "show_spoiler": "스포일러 보이기",
         "reply_post": "댓글",
         "report_post": "게시물 신고하기",
         "delete_post": "게시물 삭제하기",
         "removed": "게시물이 삭제되었습니다.",
-        "copy_link": "주소 복사"
+        "copy_link": "주소 복사",
+        "spoiler_label": "스포일러",
+        "removedBy": "에 의해 삭제됨",
+        "removedBySelf": "작성자",
+        "sort_newest_first": "최신순 정렬",
+        "sort_oldest_first": "오래된순 정렬",
+        "replies_heading": "댓글"
     },
     "reporting": {
         "title": "게시물 신고하기",
@@ -152,6 +203,46 @@
         "reason_nsfw": "성적인 유해함",
         "reason_piracy": "불법 복제",
         "reason_inappropiate_ingame": "게임에서의 부적절한 행위",
-        "reason_missing_images": "이미지가 없음"
+        "reason_missing_images": "이미지가 없음",
+        "reason_others": "기타",
+        "reason_not_nice": "악의적/무례함/혐오 표현 (규칙 1)",
+        "reason_inappropriate": "부적절함/선정적 콘텐츠 (규칙 2)",
+        "reason_spam": "스팸/홍보성 게시물 (규칙 3)",
+        "reason_offtopic": "주제에 맞지 않음 (규칙 4)",
+        "reason_piracy_new": "불법 복제물 공유 (규칙 5)",
+        "reason_exploits": "API 및 버그 악용 (규칙 8)",
+        "reason_drama": "분쟁/논란 유발 (규칙 9)",
+        "reason_cheating": "온라인 치트 사용 (규칙 10)",
+        "reason_spoiler_new": "스포일러 표기 안 함 (규칙 11)",
+        "reason_personal_info_new": "개인정보 노출 (규칙 12)",
+        "reason_politics": "정치적 내용 (규칙 13)",
+        "reason_misinformation": "허위 정보/부적절한 조언 (규칙 14)",
+        "reason_impersonation": "사칭 (규칙 15)"
+    },
+    "login": {
+        "title": "Juxtaposition에 로그인",
+        "heading": "Juxtaposition에 가입",
+        "sub_title": "아래에 계정 정보를 입력하세요",
+        "username": "사용자 이름",
+        "password": "비밀번호",
+        "forgot_password": "비밀번호를 잊으셨나요?",
+        "no_account": "계정이 없나요?",
+        "login_action": "로그인",
+        "no_account_setup": "계정 생성은 Wii U나 3DS를 연동했을 때만 가능합니다."
+    },
+    "error": {
+        "title": "에러코드: {{code}}",
+        "heading": "에러코드:{{code}} 오류내용:{{message}}",
+        "message": "앗! 찾으시는 페이지를 못 찾으셨던 것 같네요.<newline/>링크를 다시 한 번 확인하시거나 나중에 다시 시도하세요",
+        "no_access": "귀하는 이 애플리케이션에 접근할 권한이 없습니다 ({{code}})",
+        "message_web": "현재 서버 상태<status>를 확인하세요</status>.<newline/>또는 <home>홈페이지로 돌아가세요</home>",
+        "error_details": "요청 ID: {{id}}"
+    },
+    "moderation": {
+        "title": "커뮤니티 관리",
+        "silently_delete_post": "조용히 삭제",
+        "mark_as_spoiler": "스포일러로 표시",
+        "mark_as_not_spoiler": "스포일러 표시 해제",
+        "moderate_user": "사용자 관리"
     }
 }

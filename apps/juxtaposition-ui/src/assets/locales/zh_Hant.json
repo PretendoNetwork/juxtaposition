@@ -24,7 +24,8 @@
         "people_feed": "追蹤中動態",
         "people_feed_short": "追蹤中",
         "system_message": "系統訊息",
-        "mascot_name": "頻寬"
+        "mascot_name": "頻寬",
+        "load_more": "載入更多"
     },
     "all_communities": {
         "text": "所有社群",
@@ -140,10 +141,10 @@
             "footer": "點觸此訊息即可查看《Juxt 社群守則》。如有任何疑問，請聯絡 Pretendo Network 論壇的版主（{{contactModsUrl}}）。"
         },
         "limited_from_posting": {
-            "message": "您已被限制發佈。",
-            "message_with_reason": "您已被限制發佈。原因：\"{{reason}}\"。",
-            "temporary": "您已被限制發佈，直至 {{until}}。",
-            "temporary_with_reason": "您已被限制發佈，直至 {{until}}。原因：\"{{reason}}\"。",
+            "message": "您已遭限制發佈。",
+            "message_with_reason": "您已遭限制發佈。原因：\"{{reason}}\"。",
+            "temporary": "您已遭限制發佈，直至 {{until}}。",
+            "temporary_with_reason": "您已遭限制發佈，直至 {{until}}。原因：\"{{reason}}\"。",
             "footer": "點觸此訊息即可查看《Juxt 社群守則》。如有任何疑問，請聯絡 Pretendo Network 論壇的版主（{{banAppealUrl}}）。"
         },
         "new_empathy": {
@@ -164,7 +165,7 @@
         "spoiler_label": "劇透",
         "painting_close": "取消",
         "painting_submit": "確定",
-        "automod_error": "您的貼文包含 Juxtaposition 不允許使用的文字。若要了解更多資訊，請造訪 https://preten.do/juxt-rules"
+        "automod_error": "您的貼文包含 Juxtaposition 不允許使用的文字。若要瞭解更多資訊，請造訪 https://preten.do/juxt-rules"
     },
     "login": {
         "title": "Juxtaposition 登入",
@@ -197,16 +198,19 @@
         "reply_post": "回覆",
         "report_post": "檢舉貼文",
         "delete_post": "刪除貼文",
-        "removed": "此貼文已刪除。",
+        "removed": "此貼文已遭刪除。",
         "copy_link": "複製連結",
         "sort_newest_first": "按最新排序",
         "sort_oldest_first": "按最舊排序",
-        "replies_heading": "回覆"
+        "replies_heading": "回覆",
+        "removedBy": "移除者:",
+        "removedBySelf": "作者",
+        "spoiler_label": "劇透"
     },
     "reporting": {
         "title": "檢舉貼文",
         "submit": "提交檢舉",
-        "description": "你即將檢舉一篇違反《Juxtaposition 社群守則》的貼文。此舉報將傳送給 Pretendo 的 Juxtaposition 管理員，而非此貼文的創作者。",
+        "description": "你即將檢舉一篇違反《Juxtaposition 社群守則》的貼文。此檢舉只會傳送給 Juxtaposition 的版主，而非此貼文的創作者。",
         "label": "原因：",
         "additional_info_placeholder": "輸入其他評論或資訊",
         "reason_spoiler": "劇透",
@@ -216,22 +220,22 @@
         "reason_bullying": "仇恨/霸凌",
         "reason_advertising": "宣傳廣告",
         "reason_nsfw": "露骨的性愛描寫",
-        "reason_piracy": "海盜行為",
+        "reason_piracy": "盜版行為",
         "reason_inappropiate_ingame": "遊戲中的不當行為",
         "reason_missing_images": "缺少圖片",
         "reason_others": "其他",
-        "reason_not_nice": "刻薄/粗魯/可恨（規則 1）",
+        "reason_not_nice": "刻薄/粗魯/仇恨（規則 1）",
         "reason_inappropriate": "不適宜/不適宜工作場所觀看（規則 2）",
         "reason_spam": "垃圾內容/自我推銷（規則 3）",
         "reason_offtopic": "無關內容（規則 4）",
-        "reason_piracy_new": "海盜行為（規則 5）",
+        "reason_piracy_new": "盜版行為（規則 5）",
         "reason_exploits": "API濫用/利用漏洞（規則 8）",
-        "reason_drama": "戲劇（規則 9）",
+        "reason_drama": "戲劇衝突（規則 9）",
         "reason_cheating": "線上作弊（規則 10）",
         "reason_spoiler_new": "劇透（規則 11）",
         "reason_personal_info_new": "個人資訊（規則 12）",
         "reason_politics": "政治（規則 13）",
-        "reason_misinformation": "誤傳/錯誤建議（規則 14）",
+        "reason_misinformation": "虛假資訊/不良建議（規則 14）",
         "reason_impersonation": "冒充他人（規則 15）"
     },
     "moderation": {
