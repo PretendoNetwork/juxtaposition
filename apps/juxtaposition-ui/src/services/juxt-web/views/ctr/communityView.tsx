@@ -57,9 +57,8 @@ export function CtrCommunityView(props: CommunityViewProps): ReactNode {
 									sprite={cx('sp-yeah', {
 										selected: props.isUserFollowing
 									})}
-									evt-click="follow(this)"
-									data-url="/titles/follow"
-									data-community-id={community.olive_community_id}
+									data-follow-button-url="/titles/follow"
+									data-follow-button-id={community.olive_community_id}
 								>
 								</CtrPageButton>
 							)

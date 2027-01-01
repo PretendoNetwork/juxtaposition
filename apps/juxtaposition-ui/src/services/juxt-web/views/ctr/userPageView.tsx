@@ -90,10 +90,8 @@ export function CtrUserPageView(props: UserPageViewProps): ReactNode {
 									sprite={cx('sp-yeah', {
 										selected: isRequesterFollowingUser
 									})}
-
-									evt-click="follow(this)"
-									data-url="/users/follow"
-									data-community-id={`${profile.pid}`}
+									data-follow-button-url="/users/follow"
+									data-follow-button-id={`${profile.pid}`}
 								>
 								</CtrPageButton>
 							)

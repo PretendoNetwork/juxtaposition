@@ -4,12 +4,13 @@ import { searchFormIsland } from '@/js/islands/CtrSearchForm';
 import { navTabsIsland } from '@/js/islands/CtrNavTabs';
 import { checkboxIsland } from '@/js/islands/checkbox';
 import { ctabsIsland } from '@/js/islands/ctabs';
+import { followButtonIsland } from '@/js/islands/followButton';
 import { spoilerIsland, yeahIsland } from '@/js/islands/CtrPostView';
 import { deletePostIsland } from '@/js/islands/postPageView';
 import { initNewPostView } from '@/js/new-post-view';
 import { pjaxBack, pjaxCanGoBack, pjaxInit, pjaxLoadUrl, pjaxRefresh } from '@/js/pjax';
 import { initToolbarConfigs } from '@/js/toolbar';
-import { GET, POST } from '@/js/xhr';
+import { GET } from '@/js/xhr';
 
 setInterval(checkForUpdates, 30000);
 
@@ -69,36 +70,6 @@ function checkForUpdates() {
 	});
 }
 
-function follow(el) {
-	var id = el.getAttribute('data-community-id');
-	var count = document.getElementById('followers');
-	var sprite = el.querySelector('.sprite.sp-yeah');
-	el.disabled = true;
-	var params = 'id=' + id;
-	if (sprite.classList.toggle('selected')) {
-		cave.snd_playSe('SE_OLV_MII_ADD');
-	} else {
-		cave.snd_playSe('SE_OLV_CANCEL');
-	}
-
-	POST(el.getAttribute('data-url'), params, function a(data) {
-		var response = JSON.parse(data.responseText);
-		if (!response || response.status !== 200) {
-			// Apparently there was an actual error code for not being able to yeah a post, who knew!
-			// TODO: Find more of these
-			return cave.error_callErrorViewer(155927);
-		}
-		el.disabled = false;
-		count.innerText = response.follower_count;
-		if (response.action === 'follow') {
-			el.classList.add('selected');
-		} else {
-			el.classList.remove('selected');
-		}
-	});
-}
-window.follow = follow;
-
 document.addEventListener('DOMContentLoaded', function () {
 	pjaxInit({
 		elements: ['a[data-pjax]', '[data-href]'],
@@ -148,5 +119,6 @@ islands.register([
 	spoilerIsland,
 	deletePostIsland,
 	searchFormIsland,
-	navTabsIsland
+	navTabsIsland,
+	followButtonIsland
 ]);
