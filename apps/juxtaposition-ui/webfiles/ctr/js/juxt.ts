@@ -34,9 +34,10 @@ cave.toolbar_setCallback(5, function () {
 	cave.toolbar_setActiveButton(5);
 	pjaxLoadUrl('/users/me', true);
 });
+// @ts-expect-error MESSAGE (8) missing from upstream types
 cave.toolbar_setCallback(8, function () { });
 
-function back() {
+function back(): void {
 	if (!pjaxCanGoBack()) {
 		cave.toolbar_setButtonType(0);
 	} else {
@@ -44,17 +45,18 @@ function back() {
 	}
 }
 
-function stopLoading() {
+function stopLoading(): void {
 	if (window.location.href.indexOf('/titles/show/first') !== -1) {
 		return;
 	}
 	cave.transition_end();
 	cave.lls_setItem('agree_olv', '1');
+	// @ts-expect-error incorrect upstream types
 	cave.snd_playBgm('BGM_CAVE_MAIN');
 	cave.toolbar_setVisible(true);
 }
 
-function initAll() {
+function initAll(): void {
 	initNewPostView();
 	checkForUpdates();
 	initToolbarConfigs();
@@ -62,7 +64,7 @@ function initAll() {
 	islands.loadBody();
 }
 
-function checkForUpdates() {
+function checkForUpdates(): void {
 	GET('/users/notifications.json', function updates(data) {
 		var notificationObj = JSON.parse(data.responseText);
 		var count = notificationObj.notification_count;
@@ -106,7 +108,7 @@ document.addEventListener('PjaxDone', function () {
  * especially when selfhosting. */
 document.addEventListener('error', (e) => {
 	var placeholder = '/assets/ctr/images/placeholder.gif';
-	var target = e.target;
+	var target = e.target as HTMLElement;
 	if (target.tagName === 'IMG' && target.getAttribute('src') !== placeholder) {
 		target.setAttribute('src', placeholder);
 	}
