@@ -1,7 +1,7 @@
 import '@/js/polyfills';
-import { initNavTabs } from '@/js/components/ui/CtrNavTabs';
-import { initSearchForm } from '@/js/components/ui/CtrSearchForm';
 import { islands } from '@/js/islands';
+import { searchFormIsland } from '@/js/islands/CtrSearchForm';
+import { navTabsIsland } from '@/js/islands/CtrNavTabs';
 import { checkboxIsland } from '@/js/islands/checkbox';
 import { ctabsIsland } from '@/js/islands/ctabs';
 import { spoilerIsland, yeahIsland } from '@/js/islands/CtrPostView';
@@ -69,13 +69,10 @@ function stopLoading() {
 	cave.snd_playBgm('BGM_CAVE_MAIN');
 	cave.toolbar_setVisible(true);
 }
-window.stopLoading = stopLoading;
 
 function initAll() {
 	initPosts();
 	initNewPostView();
-	initNavTabs();
-	initSearchForm();
 	checkForUpdates();
 	initToolbarConfigs();
 	pjaxRefresh();
@@ -119,16 +116,6 @@ function follow(el) {
 	});
 }
 window.follow = follow;
-
-function saveUserSettings() {
-	document.getElementById('submit').click();
-}
-window.saveUserSettings = saveUserSettings;
-function exitUserSettings() {
-	pjaxLoadUrl('/users/me', true);
-	cave.toolbar_setButtonType(1);
-}
-window.exitUserSettings = exitUserSettings;
 
 document.addEventListener('DOMContentLoaded', function () {
 	pjaxInit({
@@ -177,5 +164,7 @@ islands.register([
 	ctabsIsland,
 	yeahIsland,
 	spoilerIsland,
-	deletePostIsland
+	deletePostIsland,
+	searchFormIsland,
+	navTabsIsland
 ]);

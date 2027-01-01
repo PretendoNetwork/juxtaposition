@@ -1,7 +1,9 @@
+import { initOnInputEvent } from '@/js/debug_events';
 import { initDebugToolbar, caveFuncs } from '@/js/debug_toolbar';
 
 if (typeof cave === 'undefined') {
 	initDebugToolbar();
+	initOnInputEvent();
 	window.isDebugCave = true;
 	window.cave = {
 		/**
