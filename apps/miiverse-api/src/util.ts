@@ -166,14 +166,12 @@ export function getUserDataFromToken(token: string): Promise<ApiGetUserDataRespo
 }
 
 export function getValueFromQueryString(qs: ParsedQs, key: string): string[] {
-	const property = qs[key] as string | string[];
+	const property = qs[key];
 
-	if (property) {
-		if (Array.isArray(property)) {
-			return property;
-		} else {
-			return [property];
-		}
+	if (typeof property === 'string' && property.length > 0) {
+		return [property];
+	} else if (Array.isArray(property) && property.every(e => typeof e === 'string')) {
+		return property;
 	}
 
 	return [];
