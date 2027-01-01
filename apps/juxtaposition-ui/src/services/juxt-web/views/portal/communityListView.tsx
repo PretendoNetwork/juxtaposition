@@ -5,6 +5,7 @@ import { PortalCommunityIcon } from '@/services/juxt-web/views/portal/components
 import { PortalSearchForm } from '@/services/juxt-web/views/portal/components/ui/PortalSearchForm';
 import { prepSearchTerm } from '@/services/juxt-web/views/web/components/ui/WebSearchForm';
 import { PortalListView, PortalListViewItem } from '@/services/juxt-web/views/portal/components/PortalListView';
+import { PortalHeadline } from '@/services/juxt-web/views/portal/components/ui/PortalHeadline';
 import type { ReactNode } from 'react';
 import type { CommunityItemProps, CommunityListViewProps, CommunityOverviewViewProps } from '@/services/juxt-web/views/web/communityListView';
 
@@ -72,17 +73,17 @@ export function PortalCommunityOverviewView(props: CommunityOverviewViewProps): 
 				</header>
 				<div className="body-content">
 					<div className="communities-list">
-						<div className="headline">
-							<h2><T k="all_communities.popular_places" /></h2>
-						</div>
+						<PortalHeadline colour="purple">
+							<T k="all_communities.popular_places" />
+						</PortalHeadline>
 						<PortalListView type="table-3col" id="community-new-content">
 							{props.popularCommunities.map(community => (
 								<PortalCommunityItem key={community.olive_community_id} community={community} />
 							))}
 						</PortalListView>
-						<div className="headline headline-green">
-							<h2><T k="all_communities.new_communities" /></h2>
-						</div>
+						<PortalHeadline colour="green">
+							<T k="all_communities.new_communities" />
+						</PortalHeadline>
 						<PortalListView type="table-3col" id="community-top-content">
 							{props.newCommunities.map(community => (
 								<PortalCommunityItem key={community.olive_community_id} community={community} />

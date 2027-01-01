@@ -13,7 +13,7 @@ export function back(): void {
 
 	// Doing this here so if the B button is pressed we still get the visuals updated
 	// Class should get removed by PJAX
-	document.querySelector('[data-navbar-back]')!.classList.add('selected');
+	document.querySelector('#nav-menu-back')!.classList.add('selected');
 	// @ts-expect-error wrong upstream types
 	wiiuSound.playSoundByName('SE_OLV_MII_CANCEL', 1);
 	history.back();

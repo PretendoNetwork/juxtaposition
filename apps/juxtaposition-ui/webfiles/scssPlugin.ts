@@ -82,6 +82,7 @@ export const scssBuildEntries: Options[] = [
 			target: 'chrome20',
 
 			loader: {
+				'.inline.png': 'dataurl',
 				'.inline.svg': 'dataurl'
 			},
 			external: ['/images/*', '/fonts/*'],
