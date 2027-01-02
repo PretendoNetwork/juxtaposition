@@ -1,6 +1,6 @@
 import { GET } from '@/js/xhr';
 
-var elements: string = '';
+var elements: string[] = [];
 var selectors: string[] = [];
 // The page we are *currently* on.
 var href: string = '';
@@ -10,7 +10,7 @@ var PjaxRequest = document.createEvent('Event');
 var PjaxDone = document.createEvent('Event');
 
 export type PjaxOptions = {
-	elements: string;
+	elements: string[];
 	selectors: string[];
 };
 
@@ -24,7 +24,7 @@ export function pjaxInit(init: PjaxOptions): void {
 }
 
 function pjaxClick(this: HTMLElement, e: Event): boolean {
-	var url = this.getAttribute('href')!;
+	var url = this.getAttribute('href') || this.getAttribute('data-href')!;
 	pjaxLoadUrl(url, true);
 
 	e.preventDefault();
@@ -32,11 +32,11 @@ function pjaxClick(this: HTMLElement, e: Event): boolean {
 }
 
 export function pjaxRefresh(): void {
-	var els = document.querySelectorAll(elements);
-
-	for (var i = 0; i < els.length; i++) {
-		els[i].addEventListener('click', pjaxClick);
-	}
+	elements.forEach((element) => {
+		document.querySelectorAll(element).forEach((el) => {
+			el.addEventListener('click', pjaxClick);
+		});
+	});
 }
 
 export function pjaxLoadUrl(url: string, pushHistory: boolean): void {

@@ -19,3 +19,6 @@ No svg support.
 - `-webkit-border-radius` works but can give very terrible looking results above 2-3px, and doesn't clip the top-left corner properly. Verify design on hardware.
 - `-webkit-mask-image` and friends do not work at all despite working on contemporary Chrome. Mask image is just rendered as a normal image.
 - Flexbox exists in a limited form, named `display: -webkit-box`. Syntax is different and less capable, see [MDN for box- properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/box-flex). Remember to use `-webkit-box-*` versions.
+
+## cave_oninput event
+The `input` event and friends does not fire when editing a textarea. Instead, when swkbd closes, the engine has a hook to check for a `cave_oninput` *HTML attribute* and eval whatever script is in there, in the global scope. Unlike a normal HTML oninput, you don't get `this` nor do you get an `event` object, this is more like an indirect eval. This only works with a HTML attribute, it's not an Event in the DOM sense and you can't get at it via `addEventListener` or JavaScript properties.

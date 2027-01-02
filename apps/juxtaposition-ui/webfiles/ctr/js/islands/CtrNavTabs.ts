@@ -1,6 +1,7 @@
 import { GET } from '@/js/xhr';
 import { pjaxSetUrl, pjaxRefresh, pjaxCanGoBack } from '@/js/pjax';
-import { initPosts } from '@/js/juxt';
+import { islands } from '@/js/islands';
+import { createIsland } from '@common/js/island';
 
 function navTabsClick(this: HTMLElement, ev: Event): void {
 	/* Note: because we use ev.target here, the nav-tab can not have any HTML elements inside it.
@@ -19,7 +20,7 @@ function navTabsClick(this: HTMLElement, ev: Event): void {
 	clicked.classList.add('selected');
 
 	var targetSelector = this.getAttribute('data-nav-tabs')!;
-	var target = document.querySelector(targetSelector)!;
+	var target = document.querySelector(targetSelector) as HTMLElement;
 	var href = clicked.getAttribute('href')!;
 
 	GET(href + '?pjax=true', (xhr) => {
@@ -31,7 +32,7 @@ function navTabsClick(this: HTMLElement, ev: Event): void {
 
 		target.innerHTML = xhr.responseText;
 		pjaxSetUrl(href, true);
-		initPosts();
+		islands.loadPartial(target);
 		pjaxRefresh();
 		cave.transition_end();
 		if (pjaxCanGoBack()) {
@@ -42,8 +43,10 @@ function navTabsClick(this: HTMLElement, ev: Event): void {
 	});
 }
 
-export function initNavTabs(): void {
-	document.querySelectorAll('[data-nav-tabs]').forEach((component) => {
-		component.addEventListener('click', navTabsClick);
-	});
-}
+export var navTabsIsland = createIsland({
+	id: 'nav-tabs',
+	selector: '[data-nav-tabs]',
+	onElement: (ctx) => {
+		ctx.el.addEventListener('click', navTabsClick);
+	}
+});

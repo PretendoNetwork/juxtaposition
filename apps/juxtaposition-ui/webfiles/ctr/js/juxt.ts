@@ -1,14 +1,16 @@
 import '@/js/polyfills';
-import { initNewPostView } from '@/js/new-post-view';
-import { pjaxBack, pjaxCanGoBack, pjaxInit, pjaxLoadUrl, pjaxRefresh } from '@/js/pjax';
-import { initPostPageView, initYeahButton, initSpoilers } from '@/js/post';
-import { initToolbarConfigs } from '@/js/toolbar';
-import { GET, POST } from '@/js/xhr';
-import { initNavTabs } from '@/js/components/ui/CtrNavTabs';
-import { initSearchForm } from '@/js/components/ui/CtrSearchForm';
 import { islands } from '@/js/islands';
+import { searchFormIsland } from '@/js/islands/CtrSearchForm';
+import { navTabsIsland } from '@/js/islands/CtrNavTabs';
 import { checkboxIsland } from '@/js/islands/checkbox';
 import { ctabsIsland } from '@/js/islands/ctabs';
+import { followButtonIsland } from '@/js/islands/followButton';
+import { spoilerIsland, yeahIsland } from '@/js/islands/CtrPostView';
+import { deletePostIsland } from '@/js/islands/postPageView';
+import { initNewPostView } from '@/js/new-post-view';
+import { pjaxBack, pjaxCanGoBack, pjaxInit, pjaxLoadUrl, pjaxRefresh } from '@/js/pjax';
+import { initToolbarConfigs } from '@/js/toolbar';
+import { GET } from '@/js/xhr';
 
 setInterval(checkForUpdates, 30000);
 
@@ -32,28 +34,10 @@ cave.toolbar_setCallback(5, function () {
 	cave.toolbar_setActiveButton(5);
 	pjaxLoadUrl('/users/me', true);
 });
+// @ts-expect-error MESSAGE (8) missing from upstream types
 cave.toolbar_setCallback(8, function () { });
 
-export function initPosts() {
-	var els = document.querySelectorAll('.post-content[data-href]');
-	if (!els) {
-		return;
-	}
-	for (var i = 0; i < els.length; i++) {
-		els[i].addEventListener('click', function (e) {
-			// Prevent click event from happening if click target was in a link
-			if (e.target.closest('a[data-pjax]')) {
-				return;
-			}
-
-			pjaxLoadUrl(e.currentTarget.getAttribute('data-href'), true);
-		});
-	}
-	initYeahButton(document);
-	initSpoilers(document);
-}
-
-function back() {
+function back(): void {
 	if (!pjaxCanGoBack()) {
 		cave.toolbar_setButtonType(0);
 	} else {
@@ -61,30 +45,26 @@ function back() {
 	}
 }
 
-function stopLoading() {
+function stopLoading(): void {
 	if (window.location.href.indexOf('/titles/show/first') !== -1) {
 		return;
 	}
 	cave.transition_end();
 	cave.lls_setItem('agree_olv', '1');
+	// @ts-expect-error incorrect upstream types
 	cave.snd_playBgm('BGM_CAVE_MAIN');
 	cave.toolbar_setVisible(true);
 }
-window.stopLoading = stopLoading;
 
-function initAll() {
-	initPosts();
+function initAll(): void {
 	initNewPostView();
-	initNavTabs();
-	initPostPageView();
-	initSearchForm();
 	checkForUpdates();
 	initToolbarConfigs();
 	pjaxRefresh();
 	islands.loadBody();
 }
 
-function checkForUpdates() {
+function checkForUpdates(): void {
 	GET('/users/notifications.json', function updates(data) {
 		var notificationObj = JSON.parse(data.responseText);
 		var count = notificationObj.notification_count;
@@ -92,49 +72,9 @@ function checkForUpdates() {
 	});
 }
 
-function follow(el) {
-	var id = el.getAttribute('data-community-id');
-	var count = document.getElementById('followers');
-	var sprite = el.querySelector('.sprite.sp-yeah');
-	el.disabled = true;
-	var params = 'id=' + id;
-	if (sprite.classList.toggle('selected')) {
-		cave.snd_playSe('SE_OLV_MII_ADD');
-	} else {
-		cave.snd_playSe('SE_OLV_CANCEL');
-	}
-
-	POST(el.getAttribute('data-url'), params, function a(data) {
-		var response = JSON.parse(data.responseText);
-		if (!response || response.status !== 200) {
-			// Apparently there was an actual error code for not being able to yeah a post, who knew!
-			// TODO: Find more of these
-			return cave.error_callErrorViewer(155927);
-		}
-		el.disabled = false;
-		count.innerText = response.follower_count;
-		if (response.action === 'follow') {
-			el.classList.add('selected');
-		} else {
-			el.classList.remove('selected');
-		}
-	});
-}
-window.follow = follow;
-
-function saveUserSettings() {
-	document.getElementById('submit').click();
-}
-window.saveUserSettings = saveUserSettings;
-function exitUserSettings() {
-	pjaxLoadUrl('/users/me', true);
-	cave.toolbar_setButtonType(1);
-}
-window.exitUserSettings = exitUserSettings;
-
 document.addEventListener('DOMContentLoaded', function () {
 	pjaxInit({
-		elements: 'a[data-pjax]',
+		elements: ['a[data-pjax]', '[data-href]'],
 		selectors: ['title', '#body']
 	});
 	console.debug('Pjax initialized.');
@@ -168,7 +108,7 @@ document.addEventListener('PjaxDone', function () {
  * especially when selfhosting. */
 document.addEventListener('error', (e) => {
 	var placeholder = '/assets/ctr/images/placeholder.gif';
-	var target = e.target;
+	var target = e.target as HTMLElement;
 	if (target.tagName === 'IMG' && target.getAttribute('src') !== placeholder) {
 		target.setAttribute('src', placeholder);
 	}
@@ -176,5 +116,11 @@ document.addEventListener('error', (e) => {
 
 islands.register([
 	checkboxIsland,
-	ctabsIsland
+	ctabsIsland,
+	yeahIsland,
+	spoilerIsland,
+	deletePostIsland,
+	searchFormIsland,
+	navTabsIsland,
+	followButtonIsland
 ]);

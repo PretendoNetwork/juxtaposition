@@ -59,7 +59,7 @@ export default defineConfig([
 	{
 		name: 'ctr-js',
 		entry: [
-			'webfiles/ctr/js/juxt.js',
+			'webfiles/ctr/js/juxt.ts',
 			'webfiles/ctr/js/debug.js',
 			'webfiles/ctr/js/firstrun.js'
 		],
